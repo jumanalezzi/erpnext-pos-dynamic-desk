@@ -17,7 +17,7 @@
 &nbsp;·&nbsp;
 **🚀 [1-Click Live Interactive Demo](https://dynamicdesk.matjarypro.com/portal/demo)**
 &nbsp;·&nbsp;
-**📚 [Complete Documentation — 10 Bilingual Guides · 60 Annotated Screenshots](https://dev-desk.matjarypro.com/dd-pos-docs)**
+**📚 [Complete Documentation — 10 Bilingual Guides · 62 Annotated Screenshots](https://dev-desk.matjarypro.com/dd-pos-docs)**
 
 <br>
 
@@ -37,10 +37,10 @@
 
 | | |
 |---|---|
-| ⚡ **Built for speed** | Instant cart, barcode and touch checkout designed for peak hours |
+| ⚡ **Built for speed** | Instant cart, barcode, touch checkout, and zero-software silent thermal printing (`--kiosk-printing`) |
 | 🌍 **Truly bilingual** | Full Arabic RTL and English LTR across every screen and receipt |
 | 🧾 **Compliance-ready** | ZATCA QR receipts, tax-aware pricing and clean accounting inside ERPNext |
-| 🔌 **Offline continuity** | Keep selling during outages and reconcile safely afterwards |
+| 🔌 **True offline cold-boot** | Zero-install PWA startup after browser close or PC reboot, recovery vault & smart logout guard |
 | 🤖 **AI & voice ready** | Query and operate your store with an AI assistant through MCP |
 
 ### Feature showcase
@@ -75,11 +75,14 @@ Live exchange rates, multi-currency payments, **cash change in another currency*
 
 <img src="assets/05-multicurrency.webp" alt="Multi-currency" width="760">
 
-#### 🔌 Offline Continuity
-Offline queue with exception handling and a recovery vault with import and reconciliation.
+#### 🔌 True Offline Cold-Boot, Recovery Vault & Smart Logout Guard
+- **True Offline Cold-Boot (Zero-Install PWA):** Automatic local caching on first online visit lets cashiers reopen POS and continue selling and printing even after closing the browser or restarting the PC while offline—plus an optional 1-click Chrome / Edge standalone desktop app shortcut.
+- **Smart Pending-Sync Logout Guard:** Locks sign-out automatically whenever unsynced offline invoices remain pending to protect store revenue, while allowing instant sign-out when `0` invoices are pending (cleanly clearing local terminal access).
+- **Offline Queue & Recovery Vault:** Non-blocking sync exceptions handling plus external USB / LAN emergency recovery backup with supervisor import and reconciliation.
 
-#### 📺 Customer Display & 💬 WhatsApp Digital Receipts
-Wireless customer-facing display, quick operator switch with PIN, and signed digital receipts sent over WhatsApp.
+#### 🖨️ Silent Thermal Printing, Auto Cash Drawer, Customer Display & WhatsApp
+- **Silent Thermal Printing & Auto Cash Drawer (`--kiosk-printing`):** Zero-software 1-click silent receipt printing (`80mm` / `58mm`) and automatic cash drawer kick on Chrome and Edge—working identically online and offline.
+- **Customer Display & Digital Receipts:** Wireless or dual-screen customer-facing display, quick operator switch with PIN, and verified digital receipts sent over WhatsApp.
 
 #### 🤖 AI & Voice Assistant (MCP)
 Connect an AI assistant to ask for sales analytics and run confirmed actions with one-time confirmation steps.
@@ -97,8 +100,11 @@ Connect an AI assistant to ask for sales analytics and run confirmed actions wit
 | Electronics IMEI / serial | ✅ |
 | Multi-currency & change currency | ✅ |
 | ZATCA QR receipts | ✅ |
-| Offline continuity | ✅ |
-| WhatsApp digital receipts | ✅ |
+| True offline cold-boot (Zero-install PWA & desktop shortcut) | ✅ |
+| Smart pending-sync logout guard | ✅ |
+| Offline recovery vault (USB / LAN) & sync reconciliation | ✅ |
+| Silent thermal printing & auto cash drawer (`--kiosk-printing`) | ✅ |
+| Customer display & WhatsApp digital receipts | ✅ |
 | AI & voice (MCP) | ✅ |
 
 ### Quick start & licensing
@@ -119,10 +125,10 @@ Connect an AI assistant to ask for sales analytics and run confirmed actions wit
 
 | | |
 |---|---|
-| ⚡ **مصمم للسرعة** | سلة فورية وباركود وكاشير لمسي لأوقات الذروة |
+| ⚡ **مصمم للسرعة** | سلة فورية وباركود وكاشير لمسي وطباعة حرارية صامتة (`--kiosk-printing`) لأوقات الذروة |
 | 🌍 **ثنائي اللغة بإتقان** | عربي RTL وإنجليزي LTR في كل شاشة وإيصال |
 | 🧾 **جاهز للامتثال** | إيصالات QR للزكاة والضريبة وحسابات نظيفة داخل ERPNext |
-| 🔌 **استمرارية بلا إنترنت** | واصل البيع أثناء الانقطاع وسوِّ العمليات لاحقاً بأمان |
+| 🔌 **إقلاع فوري بلا إنترنت** | تشغيل كامل حتى بعد إغلاق المتصفح أو إعادة تشغيل الحاسب، مع خزنة استرداد وحارس خروج ذكي |
 | 🤖 **ذكاء اصطناعي وصوت** | استعلم وشغّل متجرك عبر مساعد ذكي بواسطة MCP |
 
 ### أبرز المزايا
@@ -134,7 +140,8 @@ Connect an AI assistant to ask for sales analytics and run confirmed actions wit
 - 🏬 **الجملة والبيع المتنقل:** وحدات قياس، حدود ائتمان، ومبيعات سيارة بمستودع مستقل.
 - 🧾 **QR الزكاة والمادة 19 MPV:** إيصالات QR متوافقة، **المحفظة الإلكترونية** و**بطاقات الهدايا**.
 - 💱 **تعدد العملات:** أسعار صرف فورية، دفع بعملات متعددة، **باقي نقدي بعملة أخرى**، وإغلاق وردية مطابق.
-- 🔌 **الاستمرارية دون إنترنت:** طابور أوفلاين وخزنة استرداد مع استيراد ومطابقة.
+- 🔌 **الإقلاع الفوري بدون إنترنت وحارس تسجيل الخروج الذكي:** تخزين تلقائي من أول زيارة يمكّن الكاشير من إعادة فتح نقطة البيع ومواصلة البيع والطباعة حتى بعد إغلاق المتصفح أو إعادة تشغيل الحاسب بدون إنترنت (مع اختصار سطح مكتب مستقل بنقرة واحدة على Chrome وEdge)، و**حارس ذكي لتسجيل الخروج** يقفل الخروج تلقائياً عند وجود فواتير أوفلاين بانتظار المزامنة لحماية الإيرادات ويسمح بالخروج الفوري عند تصفير الطابور (`0` معلقة)، إضافةً إلى خزنة الطوارئ مع الاستيراد والمطابقة.
+- 🖨️ **الطباعة الحرارية الصامتة وفتح الدرج تلقائياً (`--kiosk-printing`):** طباعة فورية بنقرة واحدة دون نافذة معاينة وفتح آلي لدرج النقدية على Chrome وEdge بلا أي برامج وسيطة (أونلاين وأوفلاين).
 - 📺 **شاشة العميل وواتساب:** شاشة لاسلكية للعميل، تبديل سريع للمشغّل برمز PIN، وإيصالات رقمية موقّعة عبر واتساب.
 - 🤖 **المساعد الذكي والصوت (MCP):** اطلب تحليلات المبيعات ونفّذ إجراءات مؤكدة بخطوة تأكيد لمرة واحدة.
 
