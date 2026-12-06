@@ -37,18 +37,20 @@
 
 | | |
 |---|---|
-| ⚡ **Built for speed** | Instant cart, barcode, touch checkout, and zero-software silent thermal printing (`--kiosk-printing`) |
-| 🌍 **Truly bilingual** | Full Arabic RTL and English LTR across every screen and receipt |
-| 🧾 **Compliance-ready** | ZATCA QR receipts, tax-aware pricing and clean accounting inside ERPNext |
+| ⚡ **Built for speed** | Instant cart, **Express Full-Cart** barcode mode, 2-column zero-scroll checkout, and silent thermal printing (`--kiosk-printing`) |
+| 🎨 **Clean & customizable** | Decluttered 5-item header, unified **`🧰 Tools`** menu, **6 instant color themes**, and per-currency quick cash denominations |
+| 🌍 **Truly bilingual** | Full Arabic RTL and English LTR across every screen, isolated draft slip, and tax receipt |
+| 🧾 **Compliance & print governance** | ZATCA QR receipts, **3-level admin printing policy** (`Thermal / PDF / ERPNext Print Formats`), and clean ERPNext accounting |
 | 🔌 **True offline cold-boot** | Zero-install PWA startup after browser close or PC reboot, recovery vault & smart logout guard |
-| 🤖 **AI & voice ready** | Query and operate your store with an AI assistant through MCP |
+| 🤖 **AI & voice ready** | Query and operate your store with an AI assistant through MCP (with full policy & underpayment guard parity) |
 
 ### Feature showcase
 
-#### 🛒 Retail & Supermarkets
-Barcode-first checkout, fast discounts and promotions, returns with drawer protection, cash-drawer and shift close, and multiple POS profiles with role-based access.
+#### 🛒 Retail, Supermarkets & Express Full-Cart Mode
+Switch effortlessly between visual **Card Grid**, **Detailed Table**, and **Express Full-Cart** mode (built for barcode-heavy lanes with a full-width cart, embedded live stock/price autocomplete search, and continuous hardware scanner capture). Includes a clean 5-item header, **6 instant color themes**, isolated **`DRAFT — UNPAID`** pre-checkout receipt printing, fast discounts/promotions, and drawer-protected returns.
 
 <img src="assets/01-pos-cashier.webp" alt="Retail cashier" width="760">
+<img src="assets/07-express-and-payment.webp" alt="2-Column Zero-Scroll Payment Modal and Express Full-Cart" width="760">
 
 #### 🍽️ Smart Restaurants — Floor Map, Split Bill, KDS & Guest QR Menu
 Table floor map, combos, **split bill**, live **Kitchen Display** (`/dd-pos-kds`) and a guest **QR self-ordering menu** (`/dd-menu`) with cashier approval.
@@ -67,11 +69,11 @@ Sell serialized devices by **IMEI / serial number** with the number printed on t
 #### 🏬 Wholesale & Van Sales
 Units of measure, credit guards, and warehouse-based van sales that post clean invoices.
 
-#### 🧾 ZATCA QR & Art. 19 MPV — eWallet and Gift Cards
-ZATCA-compliant QR receipts, plus **eWallet top-up / redemption** and **gift cards** aligned with Art. 19 MPV requirements.
+#### 🧾 ZATCA QR & Art. 19 MPV — Progressive eWallet & Gift Cards
+ZATCA-compliant QR receipts, plus **eWallet top-up / redemption** and **gift cards** aligned with Art. 19 MPV requirements—surfaced via **smart progressive disclosure** inside the **2-column zero-scroll Payment modal** (showing Wallet only when a registered customer holds credit `> 0`, and Gift Card only when active vouchers exist).
 
-#### 💱 Multi-Currency FX & Change Currency
-Live exchange rates, multi-currency payments, **cash change in another currency**, and reconciled shift close.
+#### 💱 Multi-Currency FX, Per-Currency Quick Bills & Change Currency
+Live exchange rates, **automatic per-currency quick cash denomination rows** in POS Settings (`SAR`, `USD`, `YER`, etc.) synced directly to the Payment modal's denomination switcher, cumulative multi-tender split payment with strict underpayment protection, **cash change in another currency**, and reconciled shift close.
 
 <img src="assets/05-multicurrency.webp" alt="Multi-currency" width="760">
 
@@ -80,7 +82,8 @@ Live exchange rates, multi-currency payments, **cash change in another currency*
 - **Smart Pending-Sync Logout Guard:** Locks sign-out automatically whenever unsynced offline invoices remain pending to protect store revenue, while allowing instant sign-out when `0` invoices are pending (cleanly clearing local terminal access).
 - **Offline Queue & Recovery Vault:** Non-blocking sync exceptions handling plus external USB / LAN emergency recovery backup with supervisor import and reconciliation.
 
-#### 🖨️ Silent Thermal Printing, Auto Cash Drawer, Customer Display & WhatsApp
+#### 🖨️ 3-Level Print Governance, Silent Printing, Customer Display & WhatsApp
+- **3-Level Admin Printing Policy & Isolated Draft Print:** Govern allowed print modes (`Thermal Only` / `PDF Only` / `Both`), lockable paper sizes (`80mm / 58mm` & `A4 / A3`), and `ERPNext Print Formats` (`Mandatory` lock vs `Default`), plus isolated **`DRAFT — UNPAID`** pre-payment slips.
 - **Silent Thermal Printing & Auto Cash Drawer (`--kiosk-printing`):** Zero-software 1-click silent receipt printing (`80mm` / `58mm`) and automatic cash drawer kick on Chrome and Edge—working identically online and offline.
 - **Customer Display & Digital Receipts:** Wireless or dual-screen customer-facing display, quick operator switch with PIN, and verified digital receipts sent over WhatsApp.
 
@@ -94,18 +97,21 @@ Connect an AI assistant to ask for sales analytics and run confirmed actions wit
 | Capability | Dynamic Desk POS |
 |---|:---:|
 | Runs natively inside ERPNext v15 | ✅ |
-| Arabic RTL + English LTR | ✅ |
+| Arabic RTL + English LTR & 6 instant POS color themes | ✅ |
+| Grid, Table & Express Full-Cart barcode layout modes | ✅ |
+| 2-column zero-scroll checkout & smart cumulative split guard | ✅ |
+| Per-currency quick cash denominations & change currency | ✅ |
+| 3-level admin printing policy (`Thermal / PDF / ERPNext Formats`) | ✅ |
 | Restaurants: floor map, split bill, KDS, QR menu | ✅ |
 | Pharmacy FEFO & expiry blocking | ✅ |
 | Electronics IMEI / serial | ✅ |
-| Multi-currency & change currency | ✅ |
-| ZATCA QR receipts | ✅ |
+| ZATCA QR receipts & isolated `DRAFT — UNPAID` pre-bill print | ✅ |
 | True offline cold-boot (Zero-install PWA & desktop shortcut) | ✅ |
 | Smart pending-sync logout guard | ✅ |
 | Offline recovery vault (USB / LAN) & sync reconciliation | ✅ |
 | Silent thermal printing & auto cash drawer (`--kiosk-printing`) | ✅ |
 | Customer display & WhatsApp digital receipts | ✅ |
-| AI & voice (MCP) | ✅ |
+| AI & voice (MCP — 21 role-scoped tools) | ✅ |
 
 ### Quick start & licensing
 1. Open the **[official portal](https://dynamicdesk.matjarypro.com/)** and sign in with your e-mail.
@@ -125,23 +131,25 @@ Connect an AI assistant to ask for sales analytics and run confirmed actions wit
 
 | | |
 |---|---|
-| ⚡ **مصمم للسرعة** | سلة فورية وباركود وكاشير لمسي وطباعة حرارية صامتة (`--kiosk-printing`) لأوقات الذروة |
-| 🌍 **ثنائي اللغة بإتقان** | عربي RTL وإنجليزي LTR في كل شاشة وإيصال |
-| 🧾 **جاهز للامتثال** | إيصالات QR للزكاة والضريبة وحسابات نظيفة داخل ERPNext |
+| ⚡ **مصمم للسرعة** | سلة فورية، وضع **السلة السريعة الكاملة** للباركود، نافذة دفع من عمودين بلا تمرير، وطباعة حرارية صامتة (`--kiosk-printing`) |
+| 🎨 **واجهة أنيقة وقابلة للتخصيص** | شريط علوي نظيف من 5 عناصر، قائمة **`🧰 الأدوات`** الموحّدة، **6 ثيمات لونية فورية**، وفئات نقدية مخصّصة لكل عملة |
+| 🌍 **ثنائي اللغة بإتقان** | عربي RTL وإنجليزي LTR في كل شاشة وإيصال ومسودة طباعة معزولة |
+| 🧾 **حوكمة طباعة وامتثال ضريبي** | إيصالات QR للزكاة والضريبة، **سياسة طباعة إدارية من 3 مستويات** (`حراري / PDF / قوالب ERPNext`)، وحسابات متوازنة |
 | 🔌 **إقلاع فوري بلا إنترنت** | تشغيل كامل حتى بعد إغلاق المتصفح أو إعادة تشغيل الحاسب، مع خزنة استرداد وحارس خروج ذكي |
-| 🤖 **ذكاء اصطناعي وصوت** | استعلم وشغّل متجرك عبر مساعد ذكي بواسطة MCP |
+| 🤖 **ذكاء اصطناعي وصوت** | استعلم وشغّل متجرك عبر مساعد ذكي بواسطة MCP متوافق بالكامل مع ضوابط الطباعة والتحصيل |
 
 ### أبرز المزايا
 
-- 🛒 **التجزئة والسوبرماركت:** كاشير بالباركود، خصومات وعروض، مرتجعات بحماية الدرج، إغلاق الوردية، وملفات نقاط بيع متعددة بصلاحيات.
+- 🛒 **التجزئة والسوبرماركت والسلة السريعة الكاملة:** ثلاثة أنماط عرض تشمل **السلة السريعة الكاملة** المخصّصة لكاونترات الباركود (جدول سلة بعرض الشاشة مع بحث فوري يعرض السعر والرصيد لحظياً)، شريط علوي نظيف مع **6 ثيمات لونية فورية**، طباعة مسودة مبدئية معزولة (**«مسودة — غير مدفوعة»**)، عروض ترويجية، ومرتجعات بحماية الدرج.
+- 💳 **نافذة دفع من عمودين بلا تمرير وظهور تدريجي ذكي:** تعرض المبلغ المستحق بوضوح أعلى عمود لطرق الدفع والتقسيم التراكمي الذكي (مع قفل صارم للتأكيد عند وجود أي مبلغ متبقٍ غير مسدد) وعمود للإدخال السريع يبدّل بين لوحة الأرقام وأزرار الفئات النقدية لكل عملة، مع إظهار بطاقة المحفظة وبطاقة الهدية تدريجياً عند توفر الرصيد فقط.
 - 🍽️ **المطاعم الذكية:** خريطة الطاولات، الكومبو، **تقسيم الفاتورة**، **شاشة المطبخ KDS** (`/dd-pos-kds`)، و**منيو QR** للضيوف (`/dd-menu`) مع موافقة الكاشير.
 - 💊 **الصيدليات:** تتبع الدفعات والصلاحية بأولوية الأقدم **FEFO** ومنع بيع المنتهي.
 - 📱 **الإلكترونيات:** بيع الأجهزة برقم **IMEI / التسلسلي** مع طباعته على الإيصال.
 - 🏬 **الجملة والبيع المتنقل:** وحدات قياس، حدود ائتمان، ومبيعات سيارة بمستودع مستقل.
 - 🧾 **QR الزكاة والمادة 19 MPV:** إيصالات QR متوافقة، **المحفظة الإلكترونية** و**بطاقات الهدايا**.
-- 💱 **تعدد العملات:** أسعار صرف فورية، دفع بعملات متعددة، **باقي نقدي بعملة أخرى**، وإغلاق وردية مطابق.
+- 💱 **تعدد العملات والفئات المخصّصة لكل عملة:** أسعار صرف فورية، صفوف تلقائية لضبط الفئات النقدية السريعة لكل عملة نشطة (`SAR`، `USD`، `YER`...) في الإعدادات، **باقي نقدي بعملة أخرى**، وإغلاق وردية مطابق.
 - 🔌 **الإقلاع الفوري بدون إنترنت وحارس تسجيل الخروج الذكي:** تخزين تلقائي من أول زيارة يمكّن الكاشير من إعادة فتح نقطة البيع ومواصلة البيع والطباعة حتى بعد إغلاق المتصفح أو إعادة تشغيل الحاسب بدون إنترنت (مع اختصار سطح مكتب مستقل بنقرة واحدة على Chrome وEdge)، و**حارس ذكي لتسجيل الخروج** يقفل الخروج تلقائياً عند وجود فواتير أوفلاين بانتظار المزامنة لحماية الإيرادات ويسمح بالخروج الفوري عند تصفير الطابور (`0` معلقة)، إضافةً إلى خزنة الطوارئ مع الاستيراد والمطابقة.
-- 🖨️ **الطباعة الحرارية الصامتة وفتح الدرج تلقائياً (`--kiosk-printing`):** طباعة فورية بنقرة واحدة دون نافذة معاينة وفتح آلي لدرج النقدية على Chrome وEdge بلا أي برامج وسيطة (أونلاين وأوفلاين).
+- 🖨️ **سياسة الطباعة ذات الـ 3 مستويات والطباعة الحرارية الصامتة (`--kiosk-printing`):** تحكم إداري كامل في نوع الطباعة (`حراري / PDF`) ومقاسات الورق (`80mm / 58mm` و`A4 / A3`) وقوالب `ERPNext` (إلزامية مقفلة أو افتراضية)، مع طباعة صامتة بنقرة واحدة وفتح آلي لدرج النقدية على Chrome وEdge بلا برامج وسيطة (أونلاين وأوفلاين).
 - 📺 **شاشة العميل وواتساب:** شاشة لاسلكية للعميل، تبديل سريع للمشغّل برمز PIN، وإيصالات رقمية موقّعة عبر واتساب.
 - 🤖 **المساعد الذكي والصوت (MCP):** اطلب تحليلات المبيعات ونفّذ إجراءات مؤكدة بخطوة تأكيد لمرة واحدة.
 
