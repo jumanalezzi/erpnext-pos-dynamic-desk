@@ -17,7 +17,11 @@
 &nbsp;·&nbsp;
 **🚀 [1-Click Live Interactive Demo](https://dynamicdesk.matjarypro.com/portal/demo)**
 &nbsp;·&nbsp;
-**📚 [Complete Documentation — 10 Bilingual Guides · 62 Annotated Screenshots](https://dev-desk.matjarypro.com/dd-pos-docs)**
+**📚 [Complete Documentation — 12 Bilingual Guides · 62 Annotated Screenshots](https://dev-desk.matjarypro.com/dd-pos-docs)**
+
+**🔐 [Roles & Permissions Matrix (EN)](docs/en/11-roles-permissions-matrix.md) · [(AR)](docs/ar/11-roles-permissions-matrix.md)**
+&nbsp;·&nbsp;
+**🧪 [Demo Seed Data & Test Accounts (EN)](docs/en/12-demo-seed-data.md) · [(AR)](docs/ar/12-demo-seed-data.md)**
 
 <br>
 
@@ -73,7 +77,7 @@ Units of measure, credit guards, and warehouse-based van sales that post clean i
 ZATCA-compliant QR receipts, plus **eWallet top-up / redemption** and **gift cards** aligned with Art. 19 MPV requirements—surfaced via **smart progressive disclosure** inside the **2-column zero-scroll Payment modal** (showing Wallet only when a registered customer holds credit `> 0`, and Gift Card only when active vouchers exist).
 
 #### 💱 Multi-Currency FX, Per-Currency Quick Bills & Change Currency
-Live exchange rates, **automatic per-currency quick cash denomination rows** in POS Settings (`SAR`, `USD`, `YER`, etc.) synced directly to the Payment modal's denomination switcher, cumulative multi-tender split payment with strict underpayment protection, **cash change in another currency**, and reconciled shift close.
+Live exchange rates, **automatic per-currency quick cash denomination rows** in POS Settings (`SAR`, `USD`, etc.) synced directly to the Payment modal's denomination switcher, cumulative multi-tender split payment with strict underpayment protection, **cash change in another currency**, and reconciled shift close.
 
 <img src="assets/05-multicurrency.webp" alt="Multi-currency" width="760">
 
@@ -112,6 +116,87 @@ Connect an AI assistant to ask for sales analytics and run confirmed actions wit
 | Silent thermal printing & auto cash drawer (`--kiosk-printing`) | ✅ |
 | Customer display & WhatsApp digital receipts | ✅ |
 | AI & voice (MCP — 21 role-scoped tools) | ✅ |
+| 100% standard ERPNext roles (zero custom roles) & 4-vertical opt-in demo seed | ✅ |
+
+### 🔐 Standard Roles & Permissions Matrix
+
+> 📄 Standalone guide: **[`docs/en/11-roles-permissions-matrix.md`](docs/en/11-roles-permissions-matrix.md)**
+
+**Dynamic Desk POS** uses only **standard ERPNext roles** — no custom roles are required. All permissions below are installed automatically on app install / `bench migrate` (idempotent standard `Custom DocPerm` records; no permission bypass in code).
+
+> [!IMPORTANT]
+> **Setup in 2 lines:** assign the user the `Sales User` (cashier) or `Sales Manager` (branch manager) role, then add the user to **POS Profile → Applicable for Users**.
+> The `Dynamic Desk POS` workspace then appears automatically in the `/app` sidebar. `Accounts User` / `System Manager` are **not** required to sell.
+
+#### 1. Pages inside `/app` (ERPNext Desk)
+
+| Page / Route | Sales User | Sales Manager | Accounts User | Accounts Manager | System Manager |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `Dynamic Desk POS` Workspace (`/app/dynamic-desk-pos`) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| POS Opening Entry (shifts) | ✅ create / submit | ✅ create / submit | ✅ | ✅ | ✅ |
+| POS Closing Entry (shifts) | ✅ create / submit | ✅ create / submit | ✅ | ✅ | ✅ |
+| POS Invoice | ✅ create / submit (no cancel) | ✅ create / submit | ✅ (no cancel) | ✅ incl. cancel | ✅ |
+| POS Profile | 👁 read only | 👁 read only | 👁 read | 👁 read | ✅ edit |
+| Analytics & Reports on the workspace | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+#### 2. Pages outside `/app`
+
+| Page / Route | Sales User | Sales Manager | Accounts User | Accounts Manager | System Manager |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Cashier counter `/dd-pos` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Kitchen Display `/dd-pos-kds` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Customer Display `/dd-pos-display` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Documentation `/dd-pos-docs` | ✅ cashier guides | ✅ all guides | ✅ cashier guides | ✅ all guides | ✅ all guides |
+| POS Settings `/dd-pos-settings` | ⛔ | 👁 view | ⛔ | ✅ | ✅ |
+| Guest QR Menu `/dd-menu` | public | public | public | public | public |
+
+> Changing exchange-rate config, default payment methods, and creating or editing POS Profiles is limited to `System Manager` / `Accounts Manager` on the server.
+
+### 🧪 Demo Seed Data & Test Accounts Guide (`DD Demo Trading Co.`)
+
+> 📄 Standalone guide: **[`docs/en/12-demo-seed-data.md`](docs/en/12-demo-seed-data.md)**
+
+> [!CAUTION]
+> **🚨 CRITICAL WARNING — Demo Company Isolation & Cleanup Rules (`DD Demo Trading Co.`)**
+> 1. **Isolated Demo Company (`DD Demo Trading Co.`):** Running `install_demo_data` provisions a completely isolated Demo Company (`DD Demo Trading Co.`) with its `4` POS Profiles, dedicated warehouses, `29` seeded demo items, and `8` `@dd-demo.com` demo users. Running `remove_demo_data` **completely purges the entire Demo Company and ALL transactions & records linked to it** (POS invoices, opening/closing shifts, GL/stock ledger entries, POS profiles, warehouses, seeded items, and seeded `@dd-demo.com` users) without touching your real company.
+> 2. **Rule for Extra Test Transactions & Profiles:** Any additional test invoices, shifts, POS profiles, or warehouses you create during evaluation **must be linked strictly to the Demo Company `DD Demo Trading Co.`** (never to your real company) so they are automatically and cleanly purged when `remove_demo_data` runs without polluting your real accounting books.
+> 3. **Explicit Warning for Manually Created Items & Users (Manual Deletion Required):** If you manually create **new test users or new test items** of your own (outside the `8` seeded `@dd-demo.com` accounts and `29` seeded demo items), they **will NOT be deleted automatically** by `remove_demo_data` in order to protect your real master data — you **must delete or disable them manually** after testing. *(Also always run `remove_demo_data` or disable all `@dd-demo.com` accounts before Production Go-Live, as demo credentials share a publicly documented password).*
+
+When the optional **Demo Seed Data** package is loaded in **Dynamic Desk POS**, the site is provisioned with an isolated demo company (`DD Demo Trading Co.`), **4 ready-to-test POS Profiles** covering every supported business vertical with opening stock and `SAR` price lists, and **8 standard-role Demo Users** (in addition to the bench `Administrator` as `System Manager`) so QA teams and client evaluators can test every workflow and role boundary right away.
+
+> [!NOTE]
+> **Loading or Re-Syncing Demo Data (`100% Idempotent` & Strictly Opt-In):**
+> - **Install / Re-Sync:** `bench --site <site-name> execute dynamic_desk_pos.setup.seed_demo_data.install_demo_data`
+> - **Purge Demo Company (`DD Demo Trading Co.`):** `bench --site <site-name> execute dynamic_desk_pos.setup.seed_demo_data.remove_demo_data`
+
+#### 1. The 4 Default Demo POS Profiles (`Verticals & Feature Comparison`)
+
+| POS Profile Name | Vertical / Mode | Key Enabled Features | What Differentiates It from the Other Profiles |
+| :--- | :--- | :--- | :--- |
+| `DD Retail POS` | Retail & Supermarket (`retail`) | Fast barcode scanning, weighed/scale items (`Kg`, e.g. Sukkari Dates `10055`), multi-UOM packaging (`Nos / Box x12 / Carton x24`), loyalty/eWallet/Gift Cards, and **Multi-Currency Checkout (`SAR + USD`)**. | **Explicit Multi-Currency showcase profile (`SAR` Saudi Riyal + `USD` US Dollar ONLY at `1 USD = 3.75 SAR`)** with dedicated `SAR` and `USD` quick-cash banknote presets (`Cash`, `Credit Card`, `DD USD Cash`), selectable change currency, and independent dual-currency shift drawer counts. |
+| `DD Pharmacy POS` | Pharmacy & Healthcare (`retail` + `FEFO`) | Pharmaceutical `Batch Numbers`, expiry date tracking, automatic **First-Expired, First-Out (`FEFO`)** allocation, near-expiry warnings, and medical device items. | Backed by an isolated `DD Pharmacy Store` warehouse stocked with three live batch states on `DDD-MED-PANADOL`: a healthy lot (`DDD-B-PAN-OK`), a near-expiry yellow-alert lot (`DDD-B-PAN-NEAR`), and an expired red hard-blocked lot (`DDD-B-PAN-EXP`). |
+| `DD Electronics POS` | Electronics & Appliances (`wholesale` + `IMEI`) | Mandatory `IMEI / Serial Number` tracking for high-ticket devices (smartphones, laptops, tablets), serial warranty printing on thermal and digital receipts, and corporate `B2B` credit/partial-payment support. | Enforces live per-unit serial scanning against `DD Electronics Store`, prevents duplicate serial sales, and unlocks corporate credit-limit checks with `DD B2B Client`. |
+| `DD Restaurant POS` | Restaurant, Cafe & KDS (`restaurant` + `KDS`) | Interactive dining floor map (`Main Hall` + `Outdoor Terrace`), service presets (`Dine-In`, `Takeaway +2 SAR`, `Delivery +10 SAR taxable`), combo swap modifiers & kitchen notes, split-bill tools, and live Kitchen Display (`/dd-pos-kds`). | Activates the full hospitality bar above the cart, streams incremental `Delta KOT` and supervisor-approved `VOID KOT` tickets to `/dd-pos-kds`, and accepts self-service table orders from `/dd-menu`. |
+
+#### 2. Demo Users & Login Credentials (`8 Standard-Role Accounts + Administrator`)
+
+| User Name | Email | Password | Standard ERPNext Role | Assigned POS Profile(s) | What You Can Test with This Account |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| كاشير التجزئة (Retail Cashier) | `cashier.retail@dd-demo.com` | `DDPos@2026` | `Sales User` | `DD Retail POS` only | Single-branch cashier isolation (sees only Retail POS), barcode/scale/multi-UOM checkout, **Multi-Currency (`SAR + USD`)** tendering & change selection, and shift open/close without invoice cancel or settings access. |
+| كاشير الصيدلية (Pharmacy Cashier) | `cashier.pharmacy@dd-demo.com` | `DDPos@2026` | `Sales User` | `DD Pharmacy POS` only | `FEFO` pharmaceutical dispensing, inspecting near-expiry (`< 30 days`) warning badges, and verifying hard server/UI blocking of expired batch `DDD-B-PAN-EXP`. |
+| كاشير الإلكترونيات (Electronics Cashier) | `cashier.electronics@dd-demo.com` | `DDPos@2026` | `Sales User` | `DD Electronics POS` only | High-ticket device checkout by scanning `IMEI / Serial` numbers, verifying serial warranty printing on receipts, and testing `B2B` credit sales for `DD B2B Client`. |
+| كاشير المطعم (Restaurant Cashier) | `cashier.restaurant@dd-demo.com` | `DDPos@2026` | `Sales User` | `DD Restaurant POS` only | Assigning dining tables, customizing `DDD-REST-COMBO` drink/side swaps, switching `Dine-In / Takeaway / Delivery` presets, dispatching tickets to `/dd-pos-kds`, and splitting bills. |
+| موظف مبيعات (Sales Staff) | `sales.user@dd-demo.com` | `DDPos@2026` | `Sales User` | All 4 POS Profiles | Floating sales staff workflow able to switch across all 4 vertical POS Profiles while remaining blocked from `/dd-pos-settings` and submitted invoice cancellation. |
+| مدير المبيعات (Sales Manager) | `sales.manager@dd-demo.com` | `DDPos@2026` | `Sales Manager` | All 4 POS Profiles | Multi-branch supervision across all 4 profiles, full access to all 12 documentation chapters, UI/print/combo/table configuration in `/dd-pos-settings`, and supervisor `PIN` approvals. |
+| موظف الحسابات (Accounts Staff) | `accounts.user@dd-demo.com` | `DDPos@2026` | `Accounts User` | All 4 POS Profiles | Reviewing POS Invoices, shift opening/closing entries, and daily collections across all 4 profiles while blocked from `/dd-pos-settings`. |
+| مدير الحسابات (Accounts Manager) | `accounts.manager@dd-demo.com` | `DDPos@2026` | `Accounts Manager` | All 4 POS Profiles | Full accounting governance across all 4 profiles, access to `/dd-pos-settings`, Multi-Currency (`SAR + USD`) exchange-rate & variance configuration, and quarantined draft invoice review. |
+| مدير النظام (`Administrator`) | `Administrator` | *Use your site's own Administrator credentials* | `System Manager` | All 4 POS Profiles | Full system administration across all 4 POS Profiles, creating/editing `POS Profile` masters, role management, and unrestricted analytics & settings control. |
+
+#### 3. Quick Cheat-Sheet for Hands-On Testing
+
+- **Supervisor Override PIN:** Pre-configured as `789456` on `Administrator`, `sales.manager@dd-demo.com`, and `accounts.manager@dd-demo.com` for testing discount overrides and kitchen `VOID KOT` approvals.
+- **Ready-to-Scan Serial / `IMEI` Numbers (`DD Electronics POS`):** Pro Phone 256GB (`DDD-ELEC-PHONE`): `358800900010001`–`358800900010005` · UltraBook Pro 16GB (`DDD-ELEC-LAPTOP`): `DDD-LAP-2026-001`–`DDD-LAP-2026-005` · Smart Tablet 11-inch (`DDD-ELEC-TABLET`): `DDD-TAB-2026-001`–`DDD-TAB-2026-005`.
+- **Sample Retail Barcodes (`DD Retail POS`):** Arabic Coffee `6285001000011`, weighed Sukkari Dates `10055`, Multi-UOM Mango Juice `6285001000059`.
 
 ### Quick start & licensing
 1. Open the **[official portal](https://dynamicdesk.matjarypro.com/)** and sign in with your e-mail.
@@ -133,7 +218,7 @@ Connect an AI assistant to ask for sales analytics and run confirmed actions wit
 |---|---|
 | ⚡ **مصمم للسرعة** | سلة فورية، وضع **السلة السريعة الكاملة** للباركود، نافذة دفع من عمودين بلا تمرير، وطباعة حرارية صامتة (`--kiosk-printing`) |
 | 🎨 **واجهة أنيقة وقابلة للتخصيص** | شريط علوي نظيف من 5 عناصر، قائمة **`🧰 الأدوات`** الموحّدة، **6 ثيمات لونية فورية**، وفئات نقدية مخصّصة لكل عملة |
-| 🌍 **ثنائي اللغة بإتقان** | عربي RTL وإنجليزي LTR في كل شاشة وإيصال ومسودة طباعة معزولة |
+| 🌍 **ثنائي اللغة بالكامل** | عربي RTL وإنجليزي LTR في كل شاشة وإيصال ومسودة طباعة معزولة |
 | 🧾 **حوكمة طباعة وامتثال ضريبي** | إيصالات QR للزكاة والضريبة، **سياسة طباعة إدارية من 3 مستويات** (`حراري / PDF / قوالب ERPNext`)، وحسابات متوازنة |
 | 🔌 **إقلاع فوري بلا إنترنت** | تشغيل كامل حتى بعد إغلاق المتصفح أو إعادة تشغيل الحاسب، مع خزنة استرداد وحارس خروج ذكي |
 | 🤖 **ذكاء اصطناعي وصوت** | استعلم وشغّل متجرك عبر مساعد ذكي بواسطة MCP متوافق بالكامل مع ضوابط الطباعة والتحصيل |
@@ -147,11 +232,91 @@ Connect an AI assistant to ask for sales analytics and run confirmed actions wit
 - 📱 **الإلكترونيات:** بيع الأجهزة برقم **IMEI / التسلسلي** مع طباعته على الإيصال.
 - 🏬 **الجملة والبيع المتنقل:** وحدات قياس، حدود ائتمان، ومبيعات سيارة بمستودع مستقل.
 - 🧾 **QR الزكاة والمادة 19 MPV:** إيصالات QR متوافقة، **المحفظة الإلكترونية** و**بطاقات الهدايا**.
-- 💱 **تعدد العملات والفئات المخصّصة لكل عملة:** أسعار صرف فورية، صفوف تلقائية لضبط الفئات النقدية السريعة لكل عملة نشطة (`SAR`، `USD`، `YER`...) في الإعدادات، **باقي نقدي بعملة أخرى**، وإغلاق وردية مطابق.
+- 💱 **تعدد العملات والفئات المخصّصة لكل عملة:** أسعار صرف فورية، صفوف تلقائية لضبط الفئات النقدية السريعة لكل عملة نشطة (`SAR`، `USD`...) في الإعدادات، **باقي نقدي بعملة أخرى**، وإغلاق وردية مطابق.
 - 🔌 **الإقلاع الفوري بدون إنترنت وحارس تسجيل الخروج الذكي:** تخزين تلقائي من أول زيارة يمكّن الكاشير من إعادة فتح نقطة البيع ومواصلة البيع والطباعة حتى بعد إغلاق المتصفح أو إعادة تشغيل الحاسب بدون إنترنت (مع اختصار سطح مكتب مستقل بنقرة واحدة على Chrome وEdge)، و**حارس ذكي لتسجيل الخروج** يقفل الخروج تلقائياً عند وجود فواتير أوفلاين بانتظار المزامنة لحماية الإيرادات ويسمح بالخروج الفوري عند تصفير الطابور (`0` معلقة)، إضافةً إلى خزنة الطوارئ مع الاستيراد والمطابقة.
 - 🖨️ **سياسة الطباعة ذات الـ 3 مستويات والطباعة الحرارية الصامتة (`--kiosk-printing`):** تحكم إداري كامل في نوع الطباعة (`حراري / PDF`) ومقاسات الورق (`80mm / 58mm` و`A4 / A3`) وقوالب `ERPNext` (إلزامية مقفلة أو افتراضية)، مع طباعة صامتة بنقرة واحدة وفتح آلي لدرج النقدية على Chrome وEdge بلا برامج وسيطة (أونلاين وأوفلاين).
 - 📺 **شاشة العميل وواتساب:** شاشة لاسلكية للعميل، تبديل سريع للمشغّل برمز PIN، وإيصالات رقمية موقّعة عبر واتساب.
 - 🤖 **المساعد الذكي والصوت (MCP):** اطلب تحليلات المبيعات ونفّذ إجراءات مؤكدة بخطوة تأكيد لمرة واحدة.
+
+### 🔐 جدول الصلاحيات والأدوار القياسية
+
+> 📄 الدليل المستقل: **[`docs/ar/11-roles-permissions-matrix.md`](docs/ar/11-roles-permissions-matrix.md)**
+
+يعتمد **Dynamic Desk POS** على **أدوار ERPNext القياسية فقط** — لا حاجة لأي أدوار مخصصة. تُثبَّت الصلاحيات التالية تلقائياً عند تثبيت التطبيق وعند كل `bench migrate` (سجلات `Custom DocPerm` قياسية وآمنة التكرار، دون أي تجاوز للصلاحيات في الكود).
+
+> [!IMPORTANT]
+> **الإعداد في سطرين:** امنح المستخدم دور `Sales User` (كاشير) أو `Sales Manager` (مدير فرع)، ثم أضفه في **POS Profile ← Applicable for Users**.
+> ستظهر مساحة العمل `Dynamic Desk POS` تلقائياً في الشريط الجانبي لـ `/app`، ولا يلزم دور `Accounts User` أو `System Manager` للبيع.
+
+#### 1. الصفحات داخل `/app` (واجهة ERPNext)
+
+| الصفحة / المسار | Sales User | Sales Manager | Accounts User | Accounts Manager | System Manager |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| مساحة العمل `Dynamic Desk POS` (`/app/dynamic-desk-pos`) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| POS Opening Entry (فتح الوردية) | ✅ إنشاء / اعتماد | ✅ إنشاء / اعتماد | ✅ | ✅ | ✅ |
+| POS Closing Entry (إغلاق الوردية) | ✅ إنشاء / اعتماد | ✅ إنشاء / اعتماد | ✅ | ✅ | ✅ |
+| POS Invoice (فواتير نقطة البيع) | ✅ إنشاء / اعتماد (دون إلغاء) | ✅ إنشاء / اعتماد | ✅ (دون إلغاء) | ✅ مع الإلغاء | ✅ |
+| POS Profile (ملف نقطة البيع) | 👁 قراءة فقط | 👁 قراءة فقط | 👁 قراءة | 👁 قراءة | ✅ تعديل |
+| التحليلات والتقارير في مساحة العمل | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+#### 2. الصفحات خارج `/app`
+
+| الصفحة / المسار | Sales User | Sales Manager | Accounts User | Accounts Manager | System Manager |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| شاشة الكاشير `/dd-pos` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| شاشة المطبخ `/dd-pos-kds` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| شاشة العميل `/dd-pos-display` | ✅ | ✅ | ✅ | ✅ | ✅ |
+| الأدلة والتوثيق `/dd-pos-docs` | ✅ أدلة الكاشير | ✅ كل الأدلة | ✅ أدلة الكاشير | ✅ كل الأدلة | ✅ كل الأدلة |
+| إعدادات نقطة البيع `/dd-pos-settings` | ⛔ | 👁 عرض | ⛔ | ✅ | ✅ |
+| قائمة الطعام للضيوف `/dd-menu` | عامة | عامة | عامة | عامة | عامة |
+
+> تعديل إعدادات أسعار الصرف وطرق الدفع الافتراضية وإنشاء ملفات نقطة البيع أو تعديلها مقيّد في الخادم بدوري `System Manager` / `Accounts Manager`.
+
+### 🧪 بيانات التجربة الجاهزة وحسابات الاختبار (`DD Demo Trading Co.`)
+
+> 📄 الدليل المستقل: **[`docs/ar/12-demo-seed-data.md`](docs/ar/12-demo-seed-data.md)**
+
+> [!CAUTION]
+> **🚨 تحذير هام وإلزامي — قواعد عزل وحذف الشركة التجريبية (`DD Demo Trading Co.`)**
+> 1. **شركة تجريبية مستقلة (`DD Demo Trading Co.`):** يقوم أمر تنزيل البيانات الافتراضية (`install_demo_data`) بإنشاء شركة تجريبية مستقلة بالكامل مع نقاط البيع الـ `4` ومستودعاتها وأصنافها الـ `29` ومستخدميها الـ `8` (`@dd-demo.com`)، وعند تشغيل أمر الحذف (`remove_demo_data`) يتم **حذف الشركة التجريبية كاملةً مع جميع معاملاتها ومتعلقاتها** (الفواتير، الورديات، القيود، نقاط البيع، المستودعات، الأصناف والمستخدمين الافتراضيين) دون المساس بشركتك الحقيقية.
+> 2. **قاعدة الإضافات التجريبية:** أي فواتير أو ورديات أو نقاط بيع أو مستودعات تضيفها بنفسك كتكملة للتجربة، **يجب ربطها بالشركة التجريبية `DD Demo Trading Co.` فقط** (وليس بشركتك الحقيقية) حتى تُحذف تلقائياً بالكامل عند تشغيل أمر الحذف دون أن تلخبط حساباتك الحقيقية.
+> 3. **تنبيه صريح للأصناف والمستخدمين الجدد (حذف يدوي إلزامي):** إذا أضاف المستخدم بنفسه **مستخدمين جدداً للتجربة أو أصنافاً جديدة للتجربة** (خارج الحسابات الـ `8` والأصناف الـ `29` الافتراضية)، **فلن يتم حذفهم تلقائياً** عند تشغيل `remove_demo_data` حمايةً لبياناتك الحقيقية، ويجب عليه **حذفهم أو تعطيلهم يدوياً** بعد انتهاء التجربة. *(كذلك يجب تشغيل `remove_demo_data` أو تعطيل حسابات `@dd-demo.com` قبل الإطلاق الفعلي للإنتاج `Production Go-Live` لأن كلمة مرورها موحّدة ومعلنة للتقييم).*
+
+عند تحميل **بيانات التجربة الاختيارية (`Demo Seed Data`)** في **Dynamic Desk POS**، يُجهَّز الموقع تلقائياً بشركة تجريبية معزولة (`DD Demo Trading Co.`) تضم **4 ملفات نقاط بيع مستقلة** تغطي كافة القطاعات التشغيلية المدعومة مع أصناف وأرصدة مخزنية حقيقية بالريال السعودي (`SAR`)، بالإضافة إلى **8 حسابات مستخدمين تجريبية** مربوطة بأدوار `ERPNext` القياسية فقط (فضلاً عن حساب مدير النظام `Administrator` بدور `System Manager`) لتمكين فرق الاختبار والعملاء من تجربة جميع المسارات والصلاحيات فوراً.
+
+> [!NOTE]
+> **تحميل أو إعادة مزامنة بيانات التجربة (آمن للتكرار `100% Idempotent` ولا يعمل تلقائياً في بيئات الإنتاج):**
+> - **التثبيت أو إعادة المزامنة:** `bench --site <site-name> execute dynamic_desk_pos.setup.seed_demo_data.install_demo_data`
+> - **حذف الشركة التجريبية (`DD Demo Trading Co.`) بالكامل:** `bench --site <site-name> execute dynamic_desk_pos.setup.seed_demo_data.remove_demo_data`
+
+#### 1. جدول نقاط البيع الافتراضية الـ 4 (مقارنة القطاعات والمزايا)
+
+| اسم ملف نقطة البيع (`POS Profile`) | القطاع / نمط التشغيل | أبرز المزايا المفعّلة في الملف | ما يميّزه عن بقية الملفات الـ 3 |
+| :--- | :--- | :--- | :--- |
+| `DD Retail POS` | التجزئة والسوبرماركت (`retail`) | مسح الباركود السريع، أصناف الوزن والميزان (`Kg` مثل تمر سكري `10055`)، تعدد وحدات القياس (`حبة / درزن ×12 / كرتون ×24`)، برامج الولاء والمحفظة وبطاقات الهدايا، و**التحصيل متعدد العملات (`SAR + USD`)**. | **الملف المخصّص لاستعراض تعدد العملات (`SAR` ريال سعودي + `USD` دولار أمريكي فقط بسعر صرف `1 USD = 3.75 SAR`)** مع أزرار فئات نقدية مستقلة لكل عملة (`Cash`، `Credit Card`، `DD USD Cash`) واختيار عملة ردّ الباقي وجرد مستقل للصندوقين. |
+| `DD Pharmacy POS` | الصيدلية والرعاية الصحية (`retail` + `FEFO`) | تتبع أرقام التشغيلات الدوائية (`Batch Numbers`)، تواريخ الانتهاء، الصرف التلقائي للأقرب انتهاءً (`FEFO`)، تنبيهات الدفعات قريبة الانتهاء، والأصناف الطبية. | ينفرد بمستودع دوائي مستقل (`DD Pharmacy Store`) يحتوي فعلياً على 3 حالات تشغيلية جاهزة للاختبار على صنف `DDD-MED-PANADOL`: دفعة سليمة (`DDD-B-PAN-OK`)، دفعة قريبة الانتهاء بشارة صفراء (`DDD-B-PAN-NEAR`)، ودفعة منتهية الصلاحية محظورة باللون الأحمر (`DDD-B-PAN-EXP`). |
+| `DD Electronics POS` | الإلكترونيات والأجهزة (`wholesale` + `IMEI`) | تتبع الأرقام التسلسلية وأرقام `IMEI` الفريدة للأجهزة عالية القيمة (جوالات، لابتوبات، أجهزة لوحية)، طباعة الرقم التسلسلي كوثيقة ضمان على الإيصال، ودعم البيع الآجل والجزئي لعملاء الشركات (`B2B`). | ينفرد بإلزام مسح الرقم التسلسلي / `IMEI` الفعلي من مستودع المعرض (`DD Electronics Store`) قبل البيع ومنع تكراره، مع تفعيل سقف ائتمان الشركات على العميل التجاري `DD B2B Client`. |
+| `DD Restaurant POS` | المطاعم والكافيهات والضيافة (`restaurant` + `KDS`) | خريطة الصالات والطاولات التفاعلية (`الصالة الرئيسية` + `التراس الخارجي`)، أنماط الطلب (`محلي`، `سفري +2 ر.س`، `توصيل +10 ر.س خاضع للضريبة`)، بدائل وجبات الكومبو والملاحظات، تقسيم الفاتورة، وشاشة المطبخ الحية (`/dd-pos-kds`). | ينفرد بواجهة الضيافة الكاملة أعلى السلة وإرسال تذاكر التحضير التزايدية (`Delta KOT`) والإلغاء المعتمد (`VOID KOT`) إلى شاشة المطبخ `/dd-pos-kds` واستقبال الطلبات الذاتية للضيوف عبر رموز الطاولات (`/dd-menu`). |
+
+#### 2. جدول مستخدمي التجربة وبيانات الدخول (`8 حسابات قياسية + مدير النظام`)
+
+| اسم المستخدم | البريد الإلكتروني (`Email`) | كلمة المرور | الدور القياسي في `ERPNext` | نقاط البيع المعيّنة (`Assigned POS Profiles`) | ماذا يمكنك اختباره بهذا الحساب؟ |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| كاشير التجزئة | `cashier.retail@dd-demo.com` | `DDPos@2026` | `Sales User` | `DD Retail POS` فقط | عزل الصلاحيات لكاشير السوبرماركت (لا يرى سوى نقطة التجزئة)، مسح الباركود، البيع بالوزن وتعدد الوحدات، و**الدفع متعدد العملات (`SAR + USD`)** وردّ الباقي وإغلاق الوردية دون صلاحية إلغاء الفواتير أو دخول الإعدادات. |
+| كاشير الصيدلية | `cashier.pharmacy@dd-demo.com` | `DDPos@2026` | `Sales User` | `DD Pharmacy POS` فقط | تجربة الصرف الدوائي بنظام `FEFO`، معاينة شارة التنبيه الأصفر للدفعات قريبة الانتهاء، والتأكد من الحظر الإجباري لبيع الدفعة المنتهية (`DDD-B-PAN-EXP`). |
+| كاشير الإلكترونيات | `cashier.electronics@dd-demo.com` | `DDPos@2026` | `Sales User` | `DD Electronics POS` فقط | بيع الأجهزة عالية القيمة عبر مسح أرقام `IMEI / Serial`، التحقق من طباعة السيريال في إيصال الضمان، وتجربة البيع الآجل للعميل التجاري `DD B2B Client`. |
+| كاشير المطعم | `cashier.restaurant@dd-demo.com` | `DDPos@2026` | `Sales User` | `DD Restaurant POS` فقط | فتح طاولة في الصالة أو التراس، تخصيص وجبة الكومبو (`DDD-REST-COMBO`)، تبديل نمط الطلب (`محلي / سفري / توصيل`)، إرسال التذاكر لشاشة المطبخ `/dd-pos-kds`، وتقسيم الفاتورة. |
+| موظف مبيعات | `sales.user@dd-demo.com` | `DDPos@2026` | `Sales User` | جميع نقاط البيع الـ 4 | تجربة موظف مبيعات متنقّل مخوّل بالبيع والتنقل بين نقاط البيع الأربع كافة، مع بقاء شاشة الإعدادات `/dd-pos-settings` وإلغاء الفواتير المعتمدة محجوبة عنه. |
+| مدير المبيعات | `sales.manager@dd-demo.com` | `DDPos@2026` | `Sales Manager` | جميع نقاط البيع الـ 4 | الإشراف على الفروع الأربعة، الوصول إلى كافة فصول الأدلة، فتح شاشة الإعدادات `/dd-pos-settings` لضبط سياسات الواجهة والطباعة والكومبو والطاولات، واعتماد تجاوزات المشرف برمز `PIN`. |
+| موظف الحسابات | `accounts.user@dd-demo.com` | `DDPos@2026` | `Accounts User` | جميع نقاط البيع الـ 4 | مراجعة فواتير نقاط البيع وسندات فتح وإغلاق الورديات والتقارير المالية اليومية عبر النقاط الأربع، مع حجب شاشة إعدادات النظام الإدارية `/dd-pos-settings`. |
+| مدير الحسابات | `accounts.manager@dd-demo.com` | `DDPos@2026` | `Accounts Manager` | جميع نقاط البيع الـ 4 | صلاحيات الإدارة المحاسبية الكاملة عبر النقاط الأربع، الدخول إلى `/dd-pos-settings`، إدارة إعدادات تعدد العملات (`SAR + USD`) وهوامش الصرف، ومعالجة الفواتير المعلّقة للمحاسب. |
+| مدير النظام (`Administrator`) | `Administrator` | *استخدم بيانات مدير النظام الخاصة بموقعك* | `System Manager` | جميع نقاط البيع الـ 4 | التحكم الإداري الكامل بالمنصة ونقاط البيع الأربع، إنشاء وتعديل ملفات `POS Profile`، إدارة صلاحيات المستخدمين، واستعراض جميع لوحات التحليلات والإعدادات. |
+
+#### 3. بيانات سريعة جاهزة للتجربة الفورية أثناء الفحص
+
+- **رمز اعتماد المشرف (`Supervisor Override PIN`):** مضبوط مسبقاً بالقيمة `789456` على حسابات `Administrator` و`sales.manager@dd-demo.com` و`accounts.manager@dd-demo.com` لاختبار الموافقة الفورية على الخصومات الاستثنائية وإلغاء أصناف المطبخ (`VOID KOT`).
+- **أرقام تسلسلية (`IMEI / Serial`) جاهزة للمسح في نقطة الإلكترونيات (`DD Electronics POS`):** جوال Dynamic Desk برو (`DDD-ELEC-PHONE`): `358800900010001`–`358800900010005` · لابتوب Dynamic Desk ألترا (`DDD-ELEC-LAPTOP`): `DDD-LAP-2026-001`–`DDD-LAP-2026-005` · جهاز لوحي ذكي (`DDD-ELEC-TABLET`): `DDD-TAB-2026-001`–`DDD-TAB-2026-005`.
+- **أرقام باركود سريعة لنقطة التجزئة (`DD Retail POS`):** قهوة عربية `6285001000011`، تمر سكري بالوزن `10055`، عصير مانجو متعدد الوحدات `6285001000059`.
 
 ### البدء والترخيص
 1. افتح **[البوابة الرسمية](https://dynamicdesk.matjarypro.com/)** وسجّل الدخول ببريدك.
