@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-[🏠 الصفحة الرئيسية](../../README.md#العربية) · [📚 فهرس الأدلة](../README.md) · [⬅ جدول الصلاحيات والأدوار القياسية](11-roles-permissions-matrix.md) · [🇬🇧 English Version](../en/12-demo-seed-data.md)
+[🏠 الصفحة الرئيسية](../../README.md#العربية) · [📚 فهرس الأدلة](../README.md) · [⬅ جدول الصلاحيات والأدوار القياسية](11-roles-permissions-matrix.md) · [🇬🇧 English Version](../en/12-demo-seed-data.md) · [التالي: إعدادات العرض والسلة ➡](13-display-cart-settings.md)
 
 </div>
 

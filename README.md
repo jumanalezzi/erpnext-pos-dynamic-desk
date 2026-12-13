@@ -22,6 +22,8 @@
 **🔐 [Roles & Permissions Matrix (EN)](docs/en/11-roles-permissions-matrix.md) · [(AR)](docs/ar/11-roles-permissions-matrix.md)**
 &nbsp;·&nbsp;
 **🧪 [Demo Seed Data & Test Accounts (EN)](docs/en/12-demo-seed-data.md) · [(AR)](docs/ar/12-demo-seed-data.md)**
+&nbsp;·&nbsp;
+**🖥️ [Display & Cart Settings (EN)](docs/en/13-display-cart-settings.md) · [(AR)](docs/ar/13-display-cart-settings.md)**
 
 <br>
 
@@ -41,7 +43,7 @@
 
 | | |
 |---|---|
-| ⚡ **Built for speed** | Instant cart, **Express Full-Cart** barcode mode, 2-column zero-scroll checkout, and silent thermal printing (`--kiosk-printing`) |
+| 🖥️ **Per-profile control** | Each `POS Profile` sets its own default view (`Grid` / `List` / `Full Cart`) plus line-item **UOM**, **Tax** and **Net / Gross** display — different layouts per branch or counter | Instant cart, **Express Full-Cart** barcode mode, 2-column zero-scroll checkout, and silent thermal printing (`--kiosk-printing`) |
 | 🎨 **Clean & customizable** | Decluttered 5-item header, unified **`🧰 Tools`** menu, **6 instant color themes**, and per-currency quick cash denominations |
 | 🌍 **Truly bilingual** | Full Arabic RTL and English LTR across every screen, isolated draft slip, and tax receipt |
 | 🧾 **Compliance & print governance** | ZATCA QR receipts, **3-level admin printing policy** (`Thermal / PDF / ERPNext Print Formats`), and clean ERPNext accounting |
@@ -51,7 +53,7 @@
 ### Feature showcase
 
 #### 🛒 Retail, Supermarkets & Express Full-Cart Mode
-Switch effortlessly between visual **Card Grid**, **Detailed Table**, and **Express Full-Cart** mode (built for barcode-heavy lanes with a full-width cart, embedded live stock/price autocomplete search, and continuous hardware scanner capture). Includes a clean 5-item header, **6 instant color themes**, isolated **`DRAFT — UNPAID`** pre-checkout receipt printing, fast discounts/promotions, and drawer-protected returns.
+Switch effortlessly between visual **Card Grid**, **Detailed Table**, and **Express Full-Cart** mode (built for barcode-heavy lanes with a full-width cart, embedded live stock/price autocomplete search, and continuous hardware scanner capture). The **3-column Express Full-Cart** (desktop) shows clean item cards with live stock/price, an optional second row for **UOM / Tax / Gross**, and alerts always above notes; side-cart and mobile use compact responsive cards. Clicking the header brand returns instantly to the terminal without losing the cart. Includes a clean 5-item header, **6 instant color themes**, isolated **`DRAFT — UNPAID`** pre-checkout receipt printing, fast discounts/promotions, and drawer-protected returns.
 
 <img src="assets/01-pos-cashier.webp" alt="Retail cashier" width="760">
 <img src="assets/07-express-and-payment.webp" alt="2-Column Zero-Scroll Payment Modal and Express Full-Cart" width="760">
@@ -71,7 +73,7 @@ Batch and expiry tracking with **first-expiry-first-out** picking and automatic 
 Sell serialized devices by **IMEI / serial number** with the number printed on the receipt.
 
 #### 🏬 Wholesale & Van Sales
-Units of measure, credit guards, and warehouse-based van sales that post clean invoices.
+Units of measure — an interactive **unit selector on the cart row** for multi-UOM items (price from ERPNext `Item Price`, with automatic conversion-factor fallback) — credit guards, and warehouse-based van sales that post clean invoices.
 
 #### 🧾 ZATCA QR & Art. 19 MPV — Progressive eWallet & Gift Cards
 ZATCA-compliant QR receipts, plus **eWallet top-up / redemption** and **gift cards** aligned with Art. 19 MPV requirements—surfaced via **smart progressive disclosure** inside the **2-column zero-scroll Payment modal** (showing Wallet only when a registered customer holds credit `> 0`, and Gift Card only when active vouchers exist).
@@ -103,6 +105,7 @@ Connect an AI assistant to ask for sales analytics and run confirmed actions wit
 | Runs natively inside ERPNext v15 | ✅ |
 | Arabic RTL + English LTR & 6 instant POS color themes | ✅ |
 | Grid, Table & Express Full-Cart barcode layout modes | ✅ |
+| Per-`POS Profile` default view, line-item UOM / Tax & Net vs. Gross totals | ✅ |
 | 2-column zero-scroll checkout & smart cumulative split guard | ✅ |
 | Per-currency quick cash denominations & change currency | ✅ |
 | 3-level admin printing policy (`Thermal / PDF / ERPNext Formats`) | ✅ |
@@ -117,6 +120,21 @@ Connect an AI assistant to ask for sales analytics and run confirmed actions wit
 | Customer display & WhatsApp digital receipts | ✅ |
 | AI & voice (MCP — 21 role-scoped tools) | ✅ |
 | 100% standard ERPNext roles (zero custom roles) & 4-vertical opt-in demo seed | ✅ |
+
+### 🖥️ Per-Profile Display & Cart Settings (v2.2)
+
+> 📄 Standalone guide: **[`docs/en/13-display-cart-settings.md`](docs/en/13-display-cart-settings.md)**
+
+Four settings live on each ERPNext `POS Profile`, so every counter keeps its own look:
+
+| Setting | Result |
+|---|---|
+| **Default View Mode** (`Grid` / `List` / `Full Cart`) | Applied automatically on login and profile switch — no stale browser cache |
+| **Show Item UOM** | Unit selector on multi-UOM cart rows; static badge for single-UOM items |
+| **Show Item Tax** | Tax rate (`%`) or fixed amount straight from ERPNext tax templates and item tax rules |
+| **Show Item Total with Tax** | Primary line total stays **Net (excl. tax)**; optional **Gross (incl. tax)** badge |
+
+`Cart Position` hides automatically in `Full Cart` mode and `Card Size` appears only in `Grid` mode.
 
 ### 🔐 Standard Roles & Permissions Matrix
 
@@ -216,6 +234,7 @@ When the optional **Demo Seed Data** package is loaded in **Dynamic Desk POS**, 
 
 | | |
 |---|---|
+| 🖥️ **تحكم لكل ملف نقطة بيع** | يحدّد كل `POS Profile` نمط العرض الافتراضي (`شبكة` / `جدول` / `سلة كاملة`) وإظهار **وحدة القياس** و**الضريبة** والإجمالي **الصافي / الشامل** على سطر السلة — بتخطيط مختلف لكل فرع أو كاونتر |
 | ⚡ **مصمم للسرعة** | سلة فورية، وضع **السلة السريعة الكاملة** للباركود، نافذة دفع من عمودين بلا تمرير، وطباعة حرارية صامتة (`--kiosk-printing`) |
 | 🎨 **واجهة أنيقة وقابلة للتخصيص** | شريط علوي نظيف من 5 عناصر، قائمة **`🧰 الأدوات`** الموحّدة، **6 ثيمات لونية فورية**، وفئات نقدية مخصّصة لكل عملة |
 | 🌍 **ثنائي اللغة بالكامل** | عربي RTL وإنجليزي LTR في كل شاشة وإيصال ومسودة طباعة معزولة |
@@ -225,18 +244,33 @@ When the optional **Demo Seed Data** package is loaded in **Dynamic Desk POS**, 
 
 ### أبرز المزايا
 
-- 🛒 **التجزئة والسوبرماركت والسلة السريعة الكاملة:** ثلاثة أنماط عرض تشمل **السلة السريعة الكاملة** المخصّصة لكاونترات الباركود (جدول سلة بعرض الشاشة مع بحث فوري يعرض السعر والرصيد لحظياً)، شريط علوي نظيف مع **6 ثيمات لونية فورية**، طباعة مسودة مبدئية معزولة (**«مسودة — غير مدفوعة»**)، عروض ترويجية، ومرتجعات بحماية الدرج.
+- 🛒 **التجزئة والسوبرماركت والسلة السريعة الكاملة:** ثلاثة أنماط عرض تشمل **السلة السريعة الكاملة** المخصّصة لكاونترات الباركود (جدول سلة بعرض الشاشة مع بحث فوري يعرض السعر والرصيد لحظياً)، تخطيط **3 أعمدة** على سطح المكتب بصف ثانٍ اختياري لـ **الوحدة / الضريبة / الإجمالي الشامل** وتنبيهات فوق الملاحظات دائماً، وبطاقات مدمجة في السلة الجانبية والجوال، مع عودة فورية لنقطة البيع بالضغط على شعار الشريط العلوي دون فقد السلة، وشريط علوي نظيف مع **6 ثيمات لونية فورية**، طباعة مسودة مبدئية معزولة (**«مسودة — غير مدفوعة»**)، عروض ترويجية، ومرتجعات بحماية الدرج.
 - 💳 **نافذة دفع من عمودين بلا تمرير وظهور تدريجي ذكي:** تعرض المبلغ المستحق بوضوح أعلى عمود لطرق الدفع والتقسيم التراكمي الذكي (مع قفل صارم للتأكيد عند وجود أي مبلغ متبقٍ غير مسدد) وعمود للإدخال السريع يبدّل بين لوحة الأرقام وأزرار الفئات النقدية لكل عملة، مع إظهار بطاقة المحفظة وبطاقة الهدية تدريجياً عند توفر الرصيد فقط.
 - 🍽️ **المطاعم الذكية:** خريطة الطاولات، الكومبو، **تقسيم الفاتورة**، **شاشة المطبخ KDS** (`/dd-pos-kds`)، و**منيو QR** للضيوف (`/dd-menu`) مع موافقة الكاشير.
 - 💊 **الصيدليات:** تتبع الدفعات والصلاحية بأولوية الأقدم **FEFO** ومنع بيع المنتهي.
 - 📱 **الإلكترونيات:** بيع الأجهزة برقم **IMEI / التسلسلي** مع طباعته على الإيصال.
-- 🏬 **الجملة والبيع المتنقل:** وحدات قياس، حدود ائتمان، ومبيعات سيارة بمستودع مستقل.
+- 🏬 **الجملة والبيع المتنقل:** وحدات قياس بقائمة اختيار تفاعلية على سطر السلة للأصناف متعددة الوحدات (السعر من `Item Price` في ERPNext مع رجوع تلقائي لمعامل التحويل)، حدود ائتمان، ومبيعات سيارة بمستودع مستقل.
 - 🧾 **QR الزكاة والمادة 19 MPV:** إيصالات QR متوافقة، **المحفظة الإلكترونية** و**بطاقات الهدايا**.
 - 💱 **تعدد العملات والفئات المخصّصة لكل عملة:** أسعار صرف فورية، صفوف تلقائية لضبط الفئات النقدية السريعة لكل عملة نشطة (`SAR`، `USD`...) في الإعدادات، **باقي نقدي بعملة أخرى**، وإغلاق وردية مطابق.
 - 🔌 **الإقلاع الفوري بدون إنترنت وحارس تسجيل الخروج الذكي:** تخزين تلقائي من أول زيارة يمكّن الكاشير من إعادة فتح نقطة البيع ومواصلة البيع والطباعة حتى بعد إغلاق المتصفح أو إعادة تشغيل الحاسب بدون إنترنت (مع اختصار سطح مكتب مستقل بنقرة واحدة على Chrome وEdge)، و**حارس ذكي لتسجيل الخروج** يقفل الخروج تلقائياً عند وجود فواتير أوفلاين بانتظار المزامنة لحماية الإيرادات ويسمح بالخروج الفوري عند تصفير الطابور (`0` معلقة)، إضافةً إلى خزنة الطوارئ مع الاستيراد والمطابقة.
 - 🖨️ **سياسة الطباعة ذات الـ 3 مستويات والطباعة الحرارية الصامتة (`--kiosk-printing`):** تحكم إداري كامل في نوع الطباعة (`حراري / PDF`) ومقاسات الورق (`80mm / 58mm` و`A4 / A3`) وقوالب `ERPNext` (إلزامية مقفلة أو افتراضية)، مع طباعة صامتة بنقرة واحدة وفتح آلي لدرج النقدية على Chrome وEdge بلا برامج وسيطة (أونلاين وأوفلاين).
 - 📺 **شاشة العميل وواتساب:** شاشة لاسلكية للعميل، تبديل سريع للمشغّل برمز PIN، وإيصالات رقمية موقّعة عبر واتساب.
 - 🤖 **المساعد الذكي والصوت (MCP):** اطلب تحليلات المبيعات ونفّذ إجراءات مؤكدة بخطوة تأكيد لمرة واحدة.
+
+### 🖥️ إعدادات العرض والسلة لكل ملف نقطة بيع (v2.2)
+
+> 📄 الدليل المستقل: **[`docs/ar/13-display-cart-settings.md`](docs/ar/13-display-cart-settings.md)**
+
+أربعة إعدادات على سجل `POS Profile` في ERPNext، فيحتفظ كل كاونتر بمظهره الخاص:
+
+| الإعداد | النتيجة |
+|---|---|
+| **نمط العرض الافتراضي** (`شبكة` / `جدول` / `سلة كاملة`) | يُطبَّق تلقائياً عند الدخول وتبديل الملف دون تسرّب من ذاكرة المتصفح |
+| **إظهار وحدة القياس** | قائمة اختيار للوحدة في الأصناف متعددة الوحدات، وشارة ثابتة للوحدة الواحدة |
+| **إظهار ضريبة الصنف** | نسبة الضريبة (`%`) أو المبلغ الثابت مباشرة من قوالب الضرائب وقواعد الأصناف في ERPNext |
+| **إظهار الإجمالي شاملاً الضريبة** | يبقى إجمالي السطر الأساسي **صافياً (بدون ضريبة)** مع شارة اختيارية للإجمالي **الشامل** |
+
+يختفي `موضع السلة` تلقائياً في نمط `السلة الكاملة`، ويظهر `حجم البطاقة` في نمط `الشبكة` فقط.
 
 ### 🔐 جدول الصلاحيات والأدوار القياسية
 

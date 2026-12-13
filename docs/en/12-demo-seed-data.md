@@ -1,4 +1,4 @@
-[🏠 Showcase Home](../../README.md) · [📚 Docs Index](../README.md) · [⬅ Standard Roles & Permissions Matrix](11-roles-permissions-matrix.md) · [🇸🇦 النسخة العربية](../ar/12-demo-seed-data.md)
+[🏠 Showcase Home](../../README.md) · [📚 Docs Index](../README.md) · [⬅ Standard Roles & Permissions Matrix](11-roles-permissions-matrix.md) · [🇸🇦 النسخة العربية](../ar/12-demo-seed-data.md) · [Next: Display & Cart Settings ➡](13-display-cart-settings.md)
 
 ---
 
