@@ -2,9 +2,9 @@
 
 ---
 
-# Per-Profile Display & Cart Settings (v2.2)
+# Per-Profile Display & Cart Settings
 
-**Dynamic Desk POS v2.2** lets every branch decide how its terminal looks and what each cart line shows. The four settings below live directly on the standard ERPNext **`POS Profile`** (section **Display & Cart Settings — Dynamic Desk POS**), so each counter, branch or vertical keeps its own configuration.
+**Dynamic Desk POS v2.4** lets every branch decide how its terminal looks and what each cart line shows. The four settings below live directly on the standard ERPNext **`POS Profile`** (section **Display & Cart Settings — Dynamic Desk POS**), so each counter, branch or vertical keeps its own configuration.
 
 ## 1. The four profile-level settings
 
