@@ -7,7 +7,8 @@
 ### Enterprise Bilingual (AR/EN) Point of Sale for ERPNext v15
 ### نقطة بيع احترافية ثنائية اللغة لـ ERPNext v15
 
-[![Release](https://img.shields.io/badge/Release-v2.4-0f172a?style=for-the-badge)](https://dynamicdesk.matjarypro.com)
+[![Latest Release](https://img.shields.io/badge/Latest%20Release-v2.4.0-0f172a?style=for-the-badge)](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)
+[![Changelog](https://img.shields.io/badge/Changelog-v2.4.0-334155?style=for-the-badge)](CHANGELOG.md)
 [![Free Trial](https://img.shields.io/badge/30--Day%20Free%20Trial-Available%20Now-16a34a?style=for-the-badge)](https://dynamicdesk.matjarypro.com)
 [![Bonus Days](https://img.shields.io/badge/Community%20Review-%2B15%20Bonus%20Days-7c3aed?style=for-the-badge)](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)
 [![ERPNext](https://img.shields.io/badge/ERPNext-v15-0089FF?style=for-the-badge)](https://dynamicdesk.matjarypro.com)
@@ -28,7 +29,7 @@
 &nbsp;·&nbsp;
 **📚 [Interactive Docs (12 Bilingual Guides) — الدليل التفاعلي](https://dev-desk.matjarypro.com/dd-pos-docs)**
 
-**[🇬🇧 English](#english)** · **[🇸🇦 العربية](#العربية)** · **🔐 [Roles Matrix (EN)](docs/en/11-roles-permissions-matrix.md) / [(AR)](docs/ar/11-roles-permissions-matrix.md)** · **🧪 [Demo Seed Data (EN)](docs/en/12-demo-seed-data.md) / [(AR)](docs/ar/12-demo-seed-data.md)** · **🖥️ [Display & Cart Settings (EN)](docs/en/13-display-cart-settings.md) / [(AR)](docs/ar/13-display-cart-settings.md)**
+**[🇬🇧 English](#english)** · **[🇸🇦 العربية](#العربية)** · **📦 [Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases) & [CHANGELOG.md](CHANGELOG.md)** · **🔐 [Roles Matrix (EN)](docs/en/11-roles-permissions-matrix.md) / [(AR)](docs/ar/11-roles-permissions-matrix.md)** · **🧪 [Demo Seed Data (EN)](docs/en/12-demo-seed-data.md) / [(AR)](docs/ar/12-demo-seed-data.md)** · **🖥️ [Display & Cart Settings (EN)](docs/en/13-display-cart-settings.md) / [(AR)](docs/ar/13-display-cart-settings.md)**
 
 <br>
 
@@ -43,6 +44,8 @@
 **Dynamic Desk POS v2.4** is a fast, touch-friendly, offline-first point of sale built natively on **ERPNext v15**. One unified product serves supermarkets, restaurants, pharmacies, electronics stores, and wholesale counters — in full Arabic (RTL) and English (LTR) — and keeps selling even when internet connectivity drops.
 
 > **Public Showcase Notice:** This repository is the official **public showcase & community hub** for Dynamic Desk POS. It contains documentation and product visuals only (no source code or binaries). Protected release packages and **30-Day Free Trial** licenses are delivered directly from **[dynamicdesk.matjarypro.com](https://dynamicdesk.matjarypro.com)**.
+>
+> 📦 **Releases & Changelog (`Latest Release: v2.4.0`):** Review official release notes and our **Zero-Conflict Upgrade Standard** (`bench migrate` + `bench restart`) in **[`CHANGELOG.md`](CHANGELOG.md)** and on **[GitHub Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)**.
 
 ### ✨ What's New in `v2.4`
 
@@ -272,6 +275,8 @@ When the optional **Demo Seed Data** package is loaded in **Dynamic Desk POS**, 
 **Dynamic Desk POS v2.4** نقطة بيع احترافية سريعة تعمل باللمس ومصممة للعمل بدون إنترنت (`Offline-First`)، مبنية أصلاً على **ERPNext v15**. منتج واحد متكامل يخدم السوبرماركت والمطاعم والصيدليات ومحلات الإلكترونيات وتجارة الجملة — بالعربية (`RTL`) والإنجليزية (`LTR`) — ويواصل البيع والطباعة بكفاءة كاملة حتى عند انقطاع الإنترنت.
 
 > **تنبيه واجهة العرض العامة:** هذا المستودع هو **واجهة العرض العامة ومنتدى المجتمع الرسمي** لنظام Dynamic Desk POS، ويقتصر على التوثيق واللقطات التوضيحية دون أي كود مصدري أو ملفات ثنائية. يتم طلب وتحميل حزمة التثبيت المحمية ورخصة **التجربة المجانية لمدة 30 يوماً** مباشرة عبر **[dynamicdesk.matjarypro.com](https://dynamicdesk.matjarypro.com)**.
+>
+> 📦 **الإصدارات وسجل التغييرات (`أحدث إصدار: v2.4.0`):** اطّلع على ملاحظات الإصدارات الرسمية و**معيار الترقية الآمنة بلا تعارض** (`bench migrate` + `bench restart`) عبر **[`CHANGELOG.md`](CHANGELOG.md)** وصفحة **[GitHub Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)**.
 
 ### ✨ ما الجديد في الإصدار `v2.4`
 
@@ -440,7 +445,7 @@ When the optional **Demo Seed Data** package is loaded in **Dynamic Desk POS**, 
 
 <div align="center">
 
-**🎁 [30-Day Free Trial](https://dynamicdesk.matjarypro.com)** · **🚀 [Live Demo](https://dev-desk.matjarypro.com)** · **⭐ [GitHub Discussions (+15 Bonus Days)](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)** · **🐙 [GitHub Showcase](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk)** · **✉️ [dynamicdesksupport@gmail.com](mailto:dynamicdesksupport@gmail.com)**
+**🎁 [30-Day Free Trial](https://dynamicdesk.matjarypro.com)** · **🚀 [Live Demo](https://dev-desk.matjarypro.com)** · **📦 [Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases) & [Changelog](CHANGELOG.md)** · **⭐ [GitHub Discussions (+15 Bonus Days)](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)** · **🐙 [GitHub Showcase](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk)** · **✉️ [dynamicdesksupport@gmail.com](mailto:dynamicdesksupport@gmail.com)**
 
 © 2026 Dynamic Desk — Licensed under the [Proprietary Commercial & Evaluation License](LICENSE.md)
 
