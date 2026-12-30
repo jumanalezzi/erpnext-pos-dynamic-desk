@@ -2,11 +2,13 @@
 
 <div align="center">
 
-[![Latest Release](https://img.shields.io/badge/Latest%20Release-v2.4.0-0f172a?style=for-the-badge)](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)
-[![30-Day Free Trial](https://img.shields.io/badge/30--Day%20Free%20Trial-Available%20Now-16a34a?style=for-the-badge)](https://dynamicdesk.matjarypro.com)
-[![ERPNext](https://img.shields.io/badge/ERPNext-v15%2B-0089FF?style=for-the-badge)](https://dynamicdesk.matjarypro.com)
+[![Latest Release](https://img.shields.io/badge/Latest%20Release-v2.4.1-0f172a?style=for-the-badge)](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)
+[![30-Day Free Trial](https://img.shields.io/badge/30--Day%20Free%20Trial-Available%20Now-16a34a?style=for-the-badge)](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)
+[![ERPNext](https://img.shields.io/badge/ERPNext-v15%2B%20Zero%20Core%20Patches-0089FF?style=for-the-badge)](https://dynamicdesk.matjarypro.com/portal/product/dynamic-desk-pos)
+[![Python Multi-ABI](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-3776AB?style=for-the-badge)](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)
+[![AI Specs](https://img.shields.io/badge/AI%20Specs-llms.txt-4f46e5?style=for-the-badge)](llms.txt)
 
-**[🇬🇧 Versioning & Upgrade Standard (EN)](#versioning--zero-conflict-upgrade-standard)** · **[🇸🇦 معيار الترقيم والترقية الآمنة (AR)](#معيار-ترقيم-الإصدارات-والترقية-الآمنة-بلا-تعارض)** · **[📦 v2.4.0 Release Notes](#v240--2026-12-26)** · **[GitHub Releases ↗](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)**
+**[🇬🇧 Versioning & Upgrade Standard (EN)](#versioning--zero-conflict-upgrade-standard)** · **[🇸🇦 معيار الترقيم والترقية الآمنة (AR)](#معيار-ترقيم-الإصدارات-والترقية-الآمنة-بلا-تعارض)** · **[📦 2.4.1 Release Notes](#241--2026-12-30)** · **[📦 v2.4.0 Release Notes](#v240--2026-12-26)** · **[🤖 `llms.txt`](llms.txt)** · **[GitHub Releases ↗](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)**
 
 </div>
 
@@ -35,6 +37,42 @@
   - تتكفّل تحديثات الترحيل التلقائية الآمنة (`Automatic Safe Migration Patches`) بتحديث أي سجلات `DocTypes` أو حقول أو صلاحيات قياسية مضافة دون أي تعارض.
   - يُرفق مع كل إصدار قسم واضح لـ **ملاحظات الترقية (`Upgrade Notes`)** في هذا الملف وفي صفحة **[GitHub Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)**.
   - تظل كافة بيانات العملاء، الفواتير السابقة، قيود الأستاذ العام، أرصدة المخزون، وسجلات الورديات **محفوظة وسليمة بنسبة 100%**.
+
+---
+
+## [2.4.1] — 2026-12-30
+
+### Unified Multi-ABI Packaging (`Python 3.10–3.12`), Hardened Offline Sync & AI-Evaluator Readiness — حزمة Multi-ABI الموحّدة وتعزيز مزامنة الأوفلاين وجاهزية `llms.txt`
+
+#### 🇬🇧 English — What's New in `v2.4.1`
+
+##### ✨ Key Improvements & Hardening
+- **Unified Multi-ABI Commercial Package (`Python 3.10`, `3.11`, and `3.12`):** Single `Linux x86_64` distribution package that automatically detects and matches your Frappe Bench or Docker container's active Python runtime (`3.10`, `3.11`, or `3.12`) out of the box — requiring zero manual Python ABI selection.
+- **Database-Enforced Duplicate-Invoice Protection:** Hardened end-to-end offline synchronization with strict database-level uniqueness guarantees so high-concurrency reconnects or unstable network retries never create duplicate invoices.
+- **Bilingual (`AR` / `EN`) Terminal Installer UX:** Added clear Arabic and English installation prerequisite checks alongside explicit terminal success/failure verification banners for faster, self-diagnosing deployments.
+- **Shift, Cash-Drawer & Multi-Currency Accounting Refinements:** Polished shift opening/closing denomination reconciliation, drawer balance checks, and multi-currency split-tender accounting accuracy across `POS Invoice` and direct `Sales Invoice` posting modes.
+- **Frictionless 1-Field 30-Day Free Trial & AI-Discoverable Documentation (`llms.txt`):** Streamlined instant **30-Day Free Trial** activation requiring only the target ERPNext site domain (zero payment card and no mandatory company-name form gate) at **[dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)**, paired with machine-readable technical & commercial specs in **[`llms.txt`](llms.txt)** and the umbrella ecosystem directory (**[dynamicdesk.matjarypro.com/llms.txt](https://dynamicdesk.matjarypro.com/llms.txt)**).
+
+##### 🔧 Compatibility & Zero-Conflict Upgrade Notes
+- **Platform & Runtime:** Compatible with **`ERPNext v15+`** (`15.0.0+`) on **`Linux x86_64`** across **Python `3.10`, `3.11`, and `3.12`** (Bench & Docker), with **Zero Core Patches / Zero Upgrade Conflicts**.
+- **In-Place Upgrade from `v2.4.0`:** Install the `v2.4.1` release package from **[dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)**, then run `bench --site <your-site> migrate && bench --site <your-site> clear-cache && bench restart`. All historical invoices, ledgers, shifts, and POS Profiles remain 100% intact.
+- **Commercial Licensing Timeline:** The 30-Day Free Trial is **Available Now**; paid Annual and Lifetime site licenses open on **`2027-01-15`**.
+
+---
+
+#### 🇸🇦 العربية — الجديد في الإصدار `v2.4.1`
+
+##### ✨ أبرز التحسينات والتعزيزات الهندسية
+- **حزمة تجارية موحّدة متعددة البيئات (`Multi-ABI` لـ `Python 3.10` و`3.11` و`3.12`):** حزمة تثبيت واحدة لبيئات `Linux x86_64` تتعرّف تلقائياً على إصدار Python النشط في بيئة `Frappe Bench` أو `Docker` (`3.10` أو `3.11` أو `3.12`) وتعمل مباشرة دون أي اختيار يدوي لإصدار Python.
+- **حماية على مستوى قاعدة البيانات لمنع تكرار الفواتير أثناء مزامنة الأوفلاين:** تعزيز محرك المزامنة بضمان عدم التكرار على مستوى قاعدة البيانات (`Database-Enforced Duplicate Protection`) لمنع إنشاء أي فاتورة مكررة عند عودة الاتصال أو تزامن الطلبات المتعددة.
+- **فحص متطلبات التثبيت ورسائل طرفية واضحة ثنائية اللغة (`AR` / `EN`):** إضافة فحوصات استباقية لمتطلبات البيئة باللغتين العربية والإنجليزية أثناء التثبيت مع لافتات نجاح أو تشخيص خطأ واضحة ومباشرة في الطرفية (`Terminal`).
+- **تحسينات محاسبية في الورديات وصندوق النقدية وتعدد العملات:** تدقيق إضافي لمطابقة فئات النقدية وأرصدة الدرج عند فتح وإغلاق الورديات وحسابات الدفع المقسّم متعدد العملات في وضعي `POS Invoice` و`Sales Invoice` المباشر.
+- **تفعيل فوري للتجربة المجانية (30 يوماً) بحقل واحد وتوثيق `llms.txt` للمقيّمين والذكاء الاصطناعي:** تبسيط الحصول على **التجربة المجانية لمدة 30 يوماً** بإدخال نطاق الموقع فقط (دون بطاقة ائتمانية أو بوابات نماذج معقّدة) عبر **[dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)**، مع توفير ملف التوصيف الهندسي والتجاري المهيأ للذكاء الاصطناعي **[`llms.txt`](llms.txt)** ودليل مظلة المنظومة (**[dynamicdesk.matjarypro.com/llms.txt](https://dynamicdesk.matjarypro.com/llms.txt)**).
+
+##### 🔧 التوافق وملاحظات الترقية الآمنة بلا تعارض
+- **التوافق التقني:** متوافق مع **`ERPNext v15+`** على أنظمة **`Linux x86_64`** وإصدارات **Python `3.10` و`3.11` و`3.12`** تلقائياً، مع **صفر تعديل على ملفات النواة** (`Zero Core Patches / Zero Upgrade Conflicts`).
+- **الترقية المباشرة من `v2.4.0`:** ثبّت حزمة الإصدار `v2.4.1` المحدّثة من **[dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)** ثم نفّذ `bench --site <your-site> migrate && bench --site <your-site> clear-cache && bench restart` مع الحفاظ التام بنسبة 100% على كافة الفواتير والقيود والورديات.
+- **جدول التراخيص التجارية:** التجربة المجانية لمدة 30 يوماً **متاحة الآن**، وتُفتتح التراخيص المدفوعة (السنوية والدائمة) بتاريخ **`2027-01-15`**.
 
 ---
 

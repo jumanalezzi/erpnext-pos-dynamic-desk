@@ -2,38 +2,42 @@
 
 <img src="assets/logo-desk.png" alt="Dynamic Desk" width="320">
 
-# Dynamic Desk POS v2.4
+# Dynamic Desk POS v2.4.1
 
-### Enterprise Bilingual (AR/EN) Point of Sale for ERPNext v15
-### نقطة بيع احترافية ثنائية اللغة لـ ERPNext v15
+### Enterprise Bilingual (AR/EN) Point of Sale for ERPNext v15+
+### نقطة بيع احترافية ثنائية اللغة لـ ERPNext v15+
 
-[![Latest Release](https://img.shields.io/badge/Latest%20Release-v2.4.0-0f172a?style=for-the-badge)](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)
-[![Changelog](https://img.shields.io/badge/Changelog-v2.4.0-334155?style=for-the-badge)](CHANGELOG.md)
-[![Free Trial](https://img.shields.io/badge/30--Day%20Free%20Trial-Available%20Now-16a34a?style=for-the-badge)](https://dynamicdesk.matjarypro.com)
+[![Latest Release](https://img.shields.io/badge/Latest%20Release-v2.4.1-0f172a?style=for-the-badge)](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)
+[![Changelog](https://img.shields.io/badge/Changelog-v2.4.1-334155?style=for-the-badge)](CHANGELOG.md)
+[![Free Trial](https://img.shields.io/badge/30--Day%20Free%20Trial-Available%20Now-16a34a?style=for-the-badge)](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)
 [![Bonus Days](https://img.shields.io/badge/Community%20Review-%2B15%20Bonus%20Days-7c3aed?style=for-the-badge)](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)
-[![ERPNext](https://img.shields.io/badge/ERPNext-v15-0089FF?style=for-the-badge)](https://dynamicdesk.matjarypro.com)
-[![Languages](https://img.shields.io/badge/Arabic%20RTL%20%2F%20English%20LTR-Bilingual-14b8a6?style=for-the-badge)](https://dynamicdesk.matjarypro.com)
-[![ZATCA](https://img.shields.io/badge/ZATCA-Compliant%20QR-059669?style=for-the-badge)](https://dynamicdesk.matjarypro.com)
-[![Offline](https://img.shields.io/badge/Offline--First-Ready-4f46e5?style=for-the-badge)](https://dynamicdesk.matjarypro.com)
+[![ERPNext](https://img.shields.io/badge/ERPNext-v15%2B%20Zero%20Core%20Patches-0089FF?style=for-the-badge)](https://dynamicdesk.matjarypro.com/portal/product/dynamic-desk-pos)
+[![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20Multi--ABI-3776AB?style=for-the-badge)](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)
+[![Languages](https://img.shields.io/badge/Arabic%20RTL%20%2F%20English%20LTR-Bilingual-14b8a6?style=for-the-badge)](https://dynamicdesk.matjarypro.com/portal/product/dynamic-desk-pos)
+[![ZATCA](https://img.shields.io/badge/ZATCA-Compliant%20QR-059669?style=for-the-badge)](https://dynamicdesk.matjarypro.com/portal/product/dynamic-desk-pos)
+[![Offline](https://img.shields.io/badge/Offline--First-Ready-4f46e5?style=for-the-badge)](https://dynamicdesk.matjarypro.com/portal/product/dynamic-desk-pos)
+[![AI Specs](https://img.shields.io/badge/AI%20Specs-llms.txt-1e293b?style=for-the-badge)](llms.txt)
 
 ---
 
-### 🎁 **[Download 30-Day Free Trial (Available Now) — تحميل التجربة المجانية 30 يوماً](https://dynamicdesk.matjarypro.com)**
-*Zero credit card required · Instant protected download + `.lic` offline activation*
+### 🎁 **[Download Frictionless 30-Day Free Trial (`v2.4.1`) — تحميل التجربة المجانية الفورية 30 يوماً](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)**
+*1-field site-domain activation · Zero credit card required · Unified `Python 3.10–3.12` package + `.lic` offline activation*
 <br>
-*متاح الآن مجاناً بدون بطاقة ائتمانية · تحميل فوري وتفعيل أوفلاين بملف `.lic`*
+*تفعيل فوري بحقل نطاق الموقع فقط بدون بطاقة ائتمانية · حزمة موحّدة تدعم `Python 3.10–3.12` وتفعيل أوفلاين بملف `.lic`*
 
 **🚀 [Try Live Demo — جرّب الديمو الحي](https://dev-desk.matjarypro.com)**
+&nbsp;·&nbsp;
+**🌐 [Product Overview — صفحة المنتج](https://dynamicdesk.matjarypro.com/portal/product/dynamic-desk-pos)**
 &nbsp;·&nbsp;
 **⭐ [Community Reviews & +15 Bonus Days — شارك تقييمك واحصل على +15 يوماً إضافياً](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)**
 &nbsp;·&nbsp;
 **📚 [Interactive Docs (12 Bilingual Guides) — الدليل التفاعلي](https://dev-desk.matjarypro.com/dd-pos-docs)**
 
-**[🇬🇧 English](#english)** · **[🇸🇦 العربية](#العربية)** · **📦 [Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases) & [CHANGELOG.md](CHANGELOG.md)** · **🔐 [Roles Matrix (EN)](docs/en/11-roles-permissions-matrix.md) / [(AR)](docs/ar/11-roles-permissions-matrix.md)** · **🧪 [Demo Seed Data (EN)](docs/en/12-demo-seed-data.md) / [(AR)](docs/ar/12-demo-seed-data.md)** · **🖥️ [Display & Cart Settings (EN)](docs/en/13-display-cart-settings.md) / [(AR)](docs/ar/13-display-cart-settings.md)**
+**[🇬🇧 English](#english)** · **[🇸🇦 العربية](#العربية)** · **🤖 [`llms.txt` (AI Evaluator Specs)](./llms.txt)** · **📦 [Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases) & [CHANGELOG.md](CHANGELOG.md)** · **🔐 [Roles Matrix (EN)](docs/en/11-roles-permissions-matrix.md) / [(AR)](docs/ar/11-roles-permissions-matrix.md)** · **🧪 [Demo Seed Data (EN)](docs/en/12-demo-seed-data.md) / [(AR)](docs/ar/12-demo-seed-data.md)** · **🖥️ [Display & Cart Settings (EN)](docs/en/13-display-cart-settings.md) / [(AR)](docs/ar/13-display-cart-settings.md)**
 
 <br>
 
-<img src="assets/01-pos-cashier.webp" alt="Dynamic Desk POS v2.4 cashier screen" width="860">
+<img src="assets/01-pos-cashier.webp" alt="Dynamic Desk POS v2.4.1 cashier screen" width="860">
 
 </div>
 
@@ -41,29 +45,43 @@
 
 ## English
 
-**Dynamic Desk POS v2.4** is a fast, touch-friendly, offline-first point of sale built natively on **ERPNext v15**. One unified product serves supermarkets, restaurants, pharmacies, electronics stores, and wholesale counters — in full Arabic (RTL) and English (LTR) — and keeps selling even when internet connectivity drops.
+**Dynamic Desk POS v2.4.1** is a fast, touch-friendly, offline-first point of sale built 100% natively on **ERPNext v15+** with **Zero Core Patches / Zero Upgrade Conflicts**. One unified product serves supermarkets, restaurants, pharmacies, electronics stores, and wholesale counters — in full Arabic (`RTL`) and English (`LTR`) — and keeps selling seamlessly even when internet connectivity drops.
 
-> **Public Showcase Notice:** This repository is the official **public showcase & community hub** for Dynamic Desk POS. It contains documentation and product visuals only (no source code or binaries). Protected release packages and **30-Day Free Trial** licenses are delivered directly from **[dynamicdesk.matjarypro.com](https://dynamicdesk.matjarypro.com)**.
+> **Public Showcase Notice:** This repository is the official **public showcase & community hub** for Dynamic Desk POS. It contains documentation, AI-evaluator specs, and product visuals only (no source code or binaries). Protected release packages and **frictionless 30-Day Free Trial** licenses are delivered directly from **[dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)**.
 >
-> 📦 **Releases & Changelog (`Latest Release: v2.4.0`):** Review official release notes and our **Zero-Conflict Upgrade Standard** (`bench migrate` + `bench restart`) in **[`CHANGELOG.md`](CHANGELOG.md)** and on **[GitHub Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)**.
+> 📦 **Releases & Changelog (`Latest Release: v2.4.1`):** Review official release notes and our **Zero-Conflict Upgrade Standard** (`bench migrate` + `bench restart`) in **[`CHANGELOG.md`](CHANGELOG.md)** and on **[GitHub Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)**.
+>
+> 🤖 **For AI Assistants & Technical Evaluators (`llms.txt`):** Evaluating Dynamic Desk POS with an AI coding/research assistant (Gemini, ChatGPT, Claude, Perplexity) or conducting architectural due diligence? Read **[`llms.txt`](./llms.txt)** (live mirror: **[dynamicdesk.matjarypro.com/llms/dynamic-desk-pos.txt](https://dynamicdesk.matjarypro.com/llms/dynamic-desk-pos.txt)**) for structured, verifiable technical and commercial specifications, and explore the **Dynamic Desk Ecosystem** umbrella directory at **[dynamicdesk.matjarypro.com/llms.txt](https://dynamicdesk.matjarypro.com/llms.txt)**.
 
-### ✨ What's New in `v2.4`
+### 🏗️ Compatibility & Architecture Summary
 
-- 🚦 **Traffic-Light Accounting & ZATCA Readiness (`🟢 / 🟡 / 🔴`):** Instant pre-flight readiness checks on every `POS Profile` (`🟢 Ready to Operate`, `🟡 Advisory Warning`, `🔴 Accounting Blocker`) paired with a dedicated **Tax Exceptions** review queue so accounting and tax discrepancies are caught before hitting your general ledger.
-- ⚖️ **Flexible ERPNext Accounting & Shift Reconciliation:** Choose between direct **`Sales Invoice`** posting or consolidated **`POS Invoice`** mode per branch, backed by responsive **`POS Opening Entry` / `POS Closing Entry`** multi-tender cash-drawer reconciliation.
-- 🧩 **Ready Bilingual Demo Templates:** Non-locking one-click business templates and ready-to-test profiles for **Retail**, **Restaurant (KDS & Guest QR Menu)**, **Pharmacy (FEFO Batch & Expiry)**, **Electronics (IMEI / Serial)**, and **Multi-Currency (`USD`)** operations.
-- 🔌 **Offline-First POS & Fair Multi-Branch Licensing:** Seamless offline selling with automatic background sync, fair multi-company and active-branch quota management, instant online or offline `.lic` certificate activation, and **`+15` bonus Free Trial days** unlocked right inside `/dd-pos-settings` when you share your review on **[GitHub Discussions](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)**.
+| Architectural Dimension | Production Specification & Guarantee (`v2.4.1`) |
+| :--- | :--- |
+| **ERPNext Compatibility** | **Frappe / ERPNext `v15+`** (`15.0.0` and newer — standalone installation on standard ERPNext `/app`; zero mandatory dependency on other Dynamic Desk apps) |
+| **OS & CPU Architecture** | **`Linux x86_64`** (standard production Frappe Bench & official `frappe/erpnext:v15` Docker containers) |
+| **Unified Multi-ABI Python Support** | **Automatic `Python 3.10 / 3.11 / 3.12`** runtime support in a **single unified package** (zero manual Python ABI selection) + bilingual (`AR` / `EN`) terminal prerequisite checks & clear verification banners |
+| **Core Upgrade Safety** | **Zero Core Patches / Zero Upgrade Conflicts** — modifies **zero** Frappe or ERPNext core files, keeping `bench update` and `bench migrate` completely clean |
+| **Native ERPNext Accounting** | 100% native GL, stock ledger, tax templates, pricing rules, and standard ERPNext permissions — strict shift opening/closing cash-drawer denomination counts, multi-currency split payments, and dual posting (`POS Invoice` or direct `Sales Invoice`) |
+| **Offline Resilience & Duplicate Protection** | Resilient browser offline selling continuity, automatic background sync, tamper-evident receipt verification, and **database-enforced duplicate-invoice protection** across high-concurrency reconnects |
+| **Built-In Bilingual AI Assistant** | Integrated Arabic (`RTL`) & English (`LTR`) voice and text command drawer operating strictly within the signed-in user's native ERPNext permissions with explicit confirmation gates |
+
+### ✨ What's New in `v2.4.1`
+
+- 📦 **Unified Multi-ABI Packaging (`Python 3.10 / 3.11 / 3.12`) & Bilingual Terminal Installer:** One commercial `Linux x86_64` package automatically matches Python `3.10`, `3.11`, or `3.12` on Bench and Docker, complete with clear Arabic/English prerequisite checks and terminal installation banners.
+- 🛡️ **Database-Enforced Duplicate-Invoice Protection & Accounting Refinements:** Hardened end-to-end offline synchronization with database-level duplicate prevention under high concurrency, alongside refined shift cash-drawer denomination counts and multi-currency split-payment precision.
+- 🎁 **Frictionless 1-Field 30-Day Free Trial & AI-Evaluator Specs (`llms.txt`):** Instant 30-Day Free Trial requiring only your target ERPNext site domain (no payment card, no mandatory company-name gate) at **[dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)**, plus full machine-readable architecture documentation in **[`llms.txt`](./llms.txt)**.
+- 🚦 **Traffic-Light Accounting & ZATCA Readiness (`🟢 / 🟡 / 🔴`):** Instant pre-flight readiness checks on every `POS Profile` (`🟢 Ready to Operate`, `🟡 Advisory Warning`, `🔴 Accounting Blocker`) paired with a dedicated **Tax Exceptions** review queue, direct **`Sales Invoice`** or consolidated **`POS Invoice`** posting, ready bilingual vertical templates, and **`+15` bonus Free Trial days** via **[GitHub Discussions](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)**.
 
 <div align="center">
-<img src="assets/08-settings-readiness-hub.webp" alt="Dynamic Desk POS v2.4 Multi-POS Readiness Hub (3 Green / 2 Yellow / 1 Red) and Offline .lic Activation" width="820">
+<img src="assets/08-settings-readiness-hub.webp" alt="Dynamic Desk POS v2.4.1 Multi-POS Readiness Hub (3 Green / 2 Yellow / 1 Red) and Offline .lic Activation" width="820">
 </div>
 
-### ⚡ Quick 3-Step Installation (`ERPNext v15` — Bench & Docker)
+### ⚡ Quick 3-Step Installation (`ERPNext v15+` — Bench & Docker)
 
-1. **Request Your 30-Day Free Trial (`$0`, No Credit Card):**
-   Visit **[dynamicdesk.matjarypro.com](https://dynamicdesk.matjarypro.com)** to download the protected `ERPNext v15` release package (bundled with the full `INSTALL.md` guide and `SHA-256` checksums) and claim your **30-Day Free Trial** key or `.lic` offline activation file.
-2. **Install on Your ERPNext v15 Site (Bench or Docker):**
-   - **Standard Frappe Bench (`Linux x86_64`, `Python 3.10+`):**
+1. **Claim Your Frictionless 30-Day Free Trial (`$0`, No Credit Card):**
+   Visit **[dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)** and enter your ERPNext site domain to download the unified Multi-ABI `ERPNext v15+` release package (automatically supporting **`Python 3.10 / 3.11 / 3.12`**, bundled with `INSTALL.md` and `SHA-256` checksums) and claim your **30-Day Free Trial** key or `.lic` offline activation file.
+2. **Install on Your ERPNext v15+ Site (Bench or Docker):**
+   - **Standard Frappe Bench (`Linux x86_64`, Unified `Python 3.10 / 3.11 / 3.12`):**
      ```bash
      cd ~/frappe-bench
      ./env/bin/pip install --no-deps /path/to/<dynamic_desk_pos_release_package>
@@ -77,21 +95,25 @@
      docker compose exec backend bench --site <your-site> migrate
      ```
 3. **Activate in `/dd-pos-settings` & Unlock `+15` Bonus Days:**
-   Sign in as `System Manager`, open `https://<your-site>/dd-pos-settings`, and activate your **30-Day Free Trial** instantly via email verification, license key, or offline `.lic` file upload — then start selling at `/dd-pos`.
-   > ⭐ **Want `45` Free Trial Days Total?** Share your feedback or review on **[GitHub Discussions](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)** and paste your discussion link inside `/dd-pos-settings` to unlock **`+15` extra Free Trial days** automatically! *(100% Data Sovereignty: even if a trial expires, all historical ERPNext invoices, ledgers, and reports remain 100% accessible in read-only mode).*
+   Sign in as `System Manager`, open `https://<your-site>/dd-pos-settings`, and activate your **30-Day Free Trial** instantly via license key or offline `.lic` file upload — then start selling at `/dd-pos`.
+   > ⭐ **Want `45` Free Trial Days Total?** Share your feedback or review on **[GitHub Discussions](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)** and paste your discussion link inside `/dd-pos-settings` to unlock **`+15` extra Free Trial days** automatically! *(100% Data Sovereignty: even if a trial or license expires, a safe non-destructive fallback preserves full read access to all ERPNext invoices/ledgers and permits closing any open shift).*
 
-### 💳 Plans & Pricing
+### 💳 Plans, Pricing & Dynamic Desk Ecosystem Scope
 
-| Plan | Availability | Included Capabilities | Get Started / Contact |
+| Plan / Product | Availability | Included Capabilities & Timeline | Links & Contact |
 | :--- | :---: | :--- | :--- |
-| **30-Day Free Trial** | **🟢 Available Now (`Free`)** | Zero credit card required · Full `v2.4` feature access across all business verticals · Instant online activation or offline `.lic` file · **`+15` bonus trial days** (`45` days total) via **[GitHub Discussions](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)** review · 100% ERPNext data sovereignty. | **[Download Free Trial ↗](https://dynamicdesk.matjarypro.com)**<br>**[Try Live Demo ↗](https://dev-desk.matjarypro.com)** |
-| **Commercial & Annual Plans** | **🕒 Coming Soon — Contact Us** | Multi-branch & multi-company production licensing, dedicated onboarding, and ongoing release updates tailored to your organization. | **[dynamicdesksupport@gmail.com](mailto:dynamicdesksupport@gmail.com)**<br>**[dynamicdesk.matjarypro.com](https://dynamicdesk.matjarypro.com)** |
+| **Dynamic Desk POS `v2.4.1` — 30-Day Free Trial** | **🟢 Available Now (`Free`)** | Frictionless 1-field domain activation (no credit card) · Full `v2.4.1` feature access across all business verticals · Unified `Python 3.10–3.12` Multi-ABI package + `.lic` offline activation · **`+15` bonus trial days** (`45` days total) via **[GitHub Discussions](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)** · 100% ERPNext data sovereignty. | **[Download 30-Day Free Trial ↗](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)**<br>**[Product Overview ↗](https://dynamicdesk.matjarypro.com/portal/product/dynamic-desk-pos)** · **[Live Demo ↗](https://dev-desk.matjarypro.com)** |
+| **Dynamic Desk POS — Commercial Annual & Lifetime Plans** | **🗓️ Opening `2027-01-15`** | Annual and Lifetime production site licensing, multi-branch & multi-company quotas, safe non-destructive expiry fallback, and ongoing `Zero Core Patches` release updates. *(Affiliate Partner Program live: `5%` customer discount & `5%` partner commission).* | **[Affiliate Program ↗](https://dynamicdesk.matjarypro.com/portal/affiliate)**<br>**[Support Portal ↗](https://dynamicdesk.matjarypro.com/portal/support)** · **[dynamicdesksupport@gmail.com](mailto:dynamicdesksupport@gmail.com)** |
+
+> 🌐 **Dynamic Desk Ecosystem Transparency (`Available Now` vs. `Coming Soon`):**
+> - **Available Now:** **Dynamic Desk POS (`v2.4.1`)** — standalone ERPNext v15+ Point of Sale (30-Day Free Trial live now; paid licensing opens `2027-01-15`).
+> - **Sister Ecosystem Applications (`Coming Soon`):** **Dynamic Desk** *(Unified Modern ERPNext Interface — `Coming Soon`)* · **Dynamic Desk ZATCA** *(Saudi Phase 2 E-Invoicing — `Coming Soon`)* · **Dynamic Desk AI Copilot** *(Permission-Aware AI Business Agents — `Coming Soon`)* · **Dynamic Desk WooCommerce** *(Bi-Directional E-Commerce Sync — `Coming Soon`)* · **Dynamic Desk Themes** *(Six Bilingual Light/Dark ERPNext Themes — `Coming Soon`)*. See **[dynamicdesk.matjarypro.com/llms.txt](https://dynamicdesk.matjarypro.com/llms.txt)** and **[dynamicdesk.matjarypro.com/roadmap](https://dynamicdesk.matjarypro.com/roadmap)**.
 
 ### Why Dynamic Desk POS
 
 | | |
 |---|---|
-| 🚦 **Traffic-light readiness (`v2.4`)** | Per-profile `🟢 / 🟡 / 🔴` accounting & ZATCA pre-flight diagnostics, Tax Exceptions review queue, and direct `Sales Invoice` or consolidated `POS Invoice` posting |
+| 🚦 **Traffic-light readiness (`v2.4.1`)** | Per-profile `🟢 / 🟡 / 🔴` accounting & ZATCA pre-flight diagnostics, Tax Exceptions review queue, and direct `Sales Invoice` or consolidated `POS Invoice` posting |
 | 🖥️ **Per-profile display control** | Each `POS Profile` sets its own default view (`Grid` / `List` / `Full Cart`) plus line-item **UOM**, **Tax**, and **Net / Gross** display — different layouts per branch or counter |
 | ⚡ **Engineered for cashier speed** | Instant cart, **3-column Express Full-Cart** barcode mode, 2-column zero-scroll checkout, and silent thermal printing (`--kiosk-printing`) |
 | 🎨 **Clean & customizable** | Decluttered 5-item header, unified **`🧰 Tools`** menu, **6 instant color themes**, and per-currency quick cash denominations |
@@ -150,9 +172,11 @@ Connect an AI assistant to ask for sales analytics and run confirmed actions wit
 
 ### Quick comparison
 
-| Capability | Dynamic Desk POS `v2.4` |
+| Capability | Dynamic Desk POS `v2.4.1` |
 |---|:---:|
-| Runs natively inside ERPNext v15 (Bench & Docker) | ✅ |
+| Runs 100% natively inside ERPNext v15+ (`Zero Core Patches / Zero Upgrade Conflicts`) | ✅ |
+| Unified Multi-ABI `Linux x86_64` package (`Python 3.10 / 3.11 / 3.12` auto-detected) | ✅ |
+| Database-enforced duplicate-invoice protection for offline sync | ✅ |
 | Traffic-light accounting & ZATCA readiness (`🟢 / 🟡 / 🔴`) + Tax Exceptions queue | ✅ |
 | Direct `Sales Invoice` or Consolidated `POS Invoice` accounting modes | ✅ |
 | Fair multi-company / active-branch licensing + offline `.lic` activation | ✅ |
@@ -170,7 +194,8 @@ Connect an AI assistant to ask for sales analytics and run confirmed actions wit
 | Smart pending-sync logout guard & Offline recovery vault (USB / LAN) | ✅ |
 | Silent thermal printing & auto cash drawer (`--kiosk-printing`) | ✅ |
 | Customer display & WhatsApp digital receipts | ✅ |
-| AI & voice (MCP — 21 role-scoped tools) | ✅ |
+| Built-in bilingual AI & voice assistant (permission-bound with operator confirmation) | ✅ |
+| Machine-readable AI evaluator specifications ([`llms.txt`](./llms.txt)) | ✅ |
 | 100% standard ERPNext roles (zero custom roles) & bilingual vertical demo templates | ✅ |
 
 ### 🖥️ Per-Profile Display & Cart Settings
@@ -272,29 +297,43 @@ When the optional **Demo Seed Data** package is loaded in **Dynamic Desk POS**, 
 
 ## العربية
 
-**Dynamic Desk POS v2.4** نقطة بيع احترافية سريعة تعمل باللمس ومصممة للعمل بدون إنترنت (`Offline-First`)، مبنية أصلاً على **ERPNext v15**. منتج واحد متكامل يخدم السوبرماركت والمطاعم والصيدليات ومحلات الإلكترونيات وتجارة الجملة — بالعربية (`RTL`) والإنجليزية (`LTR`) — ويواصل البيع والطباعة بكفاءة كاملة حتى عند انقطاع الإنترنت.
+**Dynamic Desk POS v2.4.1** نقطة بيع احترافية سريعة تعمل باللمس ومصممة للعمل بدون إنترنت (`Offline-First`)، مبنية أصلياً بنسبة `100%` فوق **ERPNext v15+** مع **صفر تعديل على ملفات النواة** (`Zero Core Patches / Zero Upgrade Conflicts`). منتج واحد متكامل يخدم السوبرماركت والمطاعم والصيدليات ومحلات الإلكترونيات وتجارة الجملة — بالعربية (`RTL`) والإنجليزية (`LTR`) — ويواصل البيع والطباعة بكفاءة كاملة حتى عند انقطاع الإنترنت.
 
-> **تنبيه واجهة العرض العامة:** هذا المستودع هو **واجهة العرض العامة ومنتدى المجتمع الرسمي** لنظام Dynamic Desk POS، ويقتصر على التوثيق واللقطات التوضيحية دون أي كود مصدري أو ملفات ثنائية. يتم طلب وتحميل حزمة التثبيت المحمية ورخصة **التجربة المجانية لمدة 30 يوماً** مباشرة عبر **[dynamicdesk.matjarypro.com](https://dynamicdesk.matjarypro.com)**.
+> **تنبيه واجهة العرض العامة:** هذا المستودع هو **واجهة العرض العامة ومنتدى المجتمع الرسمي** لنظام Dynamic Desk POS، ويقتصر على التوثيق ومواصفات التقييم الآلي واللقطات التوضيحية دون أي كود مصدري أو ملفات ثنائية. يتم طلب وتحميل حزمة التثبيت المحمية ورخصة **التجربة المجانية الفورية لمدة 30 يوماً** مباشرة عبر **[dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)**.
 >
-> 📦 **الإصدارات وسجل التغييرات (`أحدث إصدار: v2.4.0`):** اطّلع على ملاحظات الإصدارات الرسمية و**معيار الترقية الآمنة بلا تعارض** (`bench migrate` + `bench restart`) عبر **[`CHANGELOG.md`](CHANGELOG.md)** وصفحة **[GitHub Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)**.
+> 📦 **الإصدارات وسجل التغييرات (`أحدث إصدار: v2.4.1`):** اطّلع على ملاحظات الإصدارات الرسمية و**معيار الترقية الآمنة بلا تعارض** (`bench migrate` + `bench restart`) عبر **[`CHANGELOG.md`](CHANGELOG.md)** وصفحة **[GitHub Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases)**.
+>
+> 🤖 **لمساعدات الذكاء الاصطناعي والمقيّمين التقنيين (`llms.txt`):** لتقييم النظام هندسياً وتجارياً عبر نماذج الذكاء الاصطناعي (Gemini، ChatGPT، Claude، Perplexity) أو لفرق التدقيق التقني، راجع ملف المواصفات المهيأ **[`llms.txt`](./llms.txt)** (النسخة الحية: **[dynamicdesk.matjarypro.com/llms/dynamic-desk-pos.txt](https://dynamicdesk.matjarypro.com/llms/dynamic-desk-pos.txt)**) ودليل مظلة منظومة **Dynamic Desk** عبر **[dynamicdesk.matjarypro.com/llms.txt](https://dynamicdesk.matjarypro.com/llms.txt)**.
 
-### ✨ ما الجديد في الإصدار `v2.4`
+### 🏗️ ملخص التوافق والمعمارية الهندسية
 
-- 🚦 **فحص الجاهزية المحاسبية والزكوية بنظام الإشارة الضوئية (`🟢 / 🟡 / 🔴`):** فحص استباقي فوري لكل ملف نقطة بيع (`🟢 جاهز للتشغيل`، `🟡 تنبيه استشاري`، `🔴 عائق محاسبي`) مع طابور مخصّص لـ **المراجعة والاستثناءات الضريبية** لمعالجة أي ملاحظات ضريبية أو محاسبية قبل ترحيلها لدفتر الأستاذ العام.
-- ⚖️ **مرونة المحاسبة في ERPNext ومطابقة إغلاق الورديات:** دعم الترحيل الفوري كفاتورة مبيعات مباشرة (`Sales Invoice`) أو التجميع عبر فواتير نقطة البيع (`POS Invoice`) لكل فرع، مع مطابقة مرنة وسريعة لصندوق النقدية وطرق الدفع عند فتح وإغلاق الوردية (`POS Opening / Closing Entry`).
-- 🧩 **قوالب أنشطة ثنائية اللغة جاهزة بضغطة واحدة:** قوالب تشغيلية ذكية (إرشادية غير قافلة) وملفات تجربة جاهزة لقطاعات **التجزئة والسوبرماركت**، **المطاعم والكافيهات (شاشة المطبخ KDS ومنيو QR)**، **الصيدليات (تتبع الصلاحية FEFO)**، **الإلكترونيات (أرقام IMEI / السيريال)**، ونقاط البيع **متعددة العملات (`USD`)**.
-- 🔌 **بيع أوفلاين متكامل وترخيص عادل متعدد الفروع والشركات:** استمرارية بيع كاملة بدون إنترنت مع مزامنة تلقائية فور عودة الشبكة، وإدارة عادلة وواضحة لحصص نقاط البيع النشطة والشركات (بتفعيل سحابي فوري أو أوفلاين عبر ملف `.lic`)، بالإضافة إلى مكافأة **`+15` يوماً تجريبياً إضافياً** مباشرة من داخل التطبيق عند مشاركة تقييمك في **[GitHub Discussions](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)**.
+| البُعد المعماري | المواصفات والضمانات الهندسية (`v2.4.1`) |
+| :--- | :--- |
+| **التوافق مع ERPNext** | **Frappe / ERPNext `v15+`** (`15.0.0` فأحدث — تثبيت مستقل على `/app` القياسي دون أي اعتماد إجباري على حزم Dynamic Desk الأخرى) |
+| **نظام التشغيل والمعالج** | **`Linux x86_64`** (بيئات `Frappe Bench` الإنتاجية وحاويات `frappe/erpnext:v15` على `Docker`) |
+| **حزمة Multi-ABI موحّدة لـ Python** | دعم تلقائي مدمج لإصدارات **`Python 3.10 / 3.11 / 3.12`** في **حزمة واحدة موحّدة** (دون اختيار يدوي) + فحص متطلبات التثبيت ولافتات نجاح/تشخيص ثنائية اللغة (`AR` / `EN`) في الطرفية |
+| **سلامة النواة والترقيات** | **صفر تعديل على ملفات النواة (`Zero Core Patches / Zero Upgrade Conflicts`)** — توافق سلس وآمن مع `bench update` و`bench migrate` |
+| **محاسبة ERPNext الأصلية** | ترحيل أصلي 100% لدفتر الأستاذ والمخزون وقوالب الضرائب وصلاحيات ERPNext القياسية — فتح وإغلاق ورديات بجرد الفئات النقدية، دفع مقسّم متعدد العملات، وترحيل مزدوج (`POS Invoice` أو `Sales Invoice` مباشرة) |
+| **الاعتمادية أوفلاين ومنع التكرار** | استمرارية بيع محلية مرنة في المتصفح مع مزامنة تلقائية بالخلفية، حماية رقمية للإيصالات، و**حماية على مستوى قاعدة البيانات لمنع تكرار الفواتير** عند التزامن العالي |
+| **المساعد الذكي المدمج ثنائي اللغة** | مساعد تشغيلي مدمج (عربي `RTL` / إنجليزي `LTR`، نصي وصوتي) ملتزم كلياً بصلاحيات المستخدم الأصلية في ERPNext مع اشتراط تأكيد المشغّل قبل التنفيذ |
+
+### ✨ ما الجديد في الإصدار `v2.4.1`
+
+- 📦 **حزمة Multi-ABI موحّدة (`Python 3.10 / 3.11 / 3.12`) وتجربة تثبيت طرفية ثنائية اللغة:** حزمة `Linux x86_64` تجارية واحدة تتعرّف تلقائياً على بيئة Python النشطة (`3.10` أو `3.11` أو `3.12`) مع فحوصات متطلبات ولافتات تثبيت واضحة بالعربية والإنجليزية.
+- 🛡️ **حماية قاعدة البيانات لمنع تكرار فواتير الأوفلاين وتحسينات محاسبية:** ضمان عدم تكرار الفواتير على مستوى قاعدة البيانات أثناء المزامنة عالية التزامن، مع تحسينات دقيقة في جرد الورديات وصندوق النقدية وتعدد العملات.
+- 🎁 **تجربة مجانية فورية لمدة 30 يوماً بحقل واحد وتوثيق `llms.txt`:** تفعيل فوري للتجربة المجانية بإدخال نطاق موقع ERPNext فقط (دون بطاقة ائتمانية أو نماذج معقّدة) عبر **[dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)**، مع إضافة ملف التوصيف الآلي **[`llms.txt`](./llms.txt)**.
+- 🚦 **فحص الجاهزية المحاسبية والزكوية بالإشارة الضوئية (`🟢 / 🟡 / 🔴`):** فحص استباقي لكل ملف نقطة بيع مع طابور **الاستثناءات الضريبية**، واختيار مرن بين `Sales Invoice` المباشر أو `POS Invoice` المجمّع، وقوالب قطاعات ثنائية اللغة، ومكافأة **`+15` يوماً تجريبياً إضافياً** عند مشاركة تقييمك في **[GitHub Discussions](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)**.
 
 <div align="center">
-<img src="assets/08-settings-readiness-hub.webp" alt="مركز نقاط البيع المتعددة وفحص الجاهزية المحاسبية (3 أخضر / 2 أصفر / 1 أحمر) وتفعيل ملف .lic في Dynamic Desk POS v2.4" width="820">
+<img src="assets/08-settings-readiness-hub.webp" alt="مركز نقاط البيع المتعددة وفحص الجاهزية المحاسبية (3 أخضر / 2 أصفر / 1 أحمر) وتفعيل ملف .lic في Dynamic Desk POS v2.4.1" width="820">
 </div>
 
-### ⚡ التثبيت السريع في 3 خطوات (`ERPNext v15` — Bench & Docker)
+### ⚡ التثبيت السريع في 3 خطوات (`ERPNext v15+` — Bench & Docker)
 
-1. **اطلب حزمة التجربة المجانية لمدة 30 يوماً (مجاناً وبدون بطاقة ائتمانية):**
-   تفضّل بزيارة **[dynamicdesk.matjarypro.com](https://dynamicdesk.matjarypro.com)** لتحميل حزمة الإصدار المحمية المتوافقة مع `ERPNext v15` (مرفقةً بدليل التثبيت الكامل `INSTALL.md` وبصمات التحقق `SHA-256`) والحصول على مفتاح التفعيل أو شهادة `.lic` للتفعيل بدون إنترنت.
-2. **ثبّت الحزمة على موقع ERPNext v15 الخاص بك (`Bench` أو `Docker`):**
-   - **على بيئة Frappe Bench (`Linux x86_64`، `Python 3.10+`):**
+1. **احصل على التجربة المجانية الفورية لمدة 30 يوماً (مجاناً وبدون بطاقة ائتمانية):**
+   تفضّل بزيارة **[dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)** وأدخل نطاق موقع ERPNext الخاص بك لتحميل حزمة الإصدار الموحّدة (`Multi-ABI` الداعمة تلقائياً لـ **`Python 3.10 / 3.11 / 3.12`** مع دليل `INSTALL.md` وبصمات `SHA-256`) والحصول على مفتاح التفعيل أو شهادة `.lic` للتفعيل بدون إنترنت.
+2. **ثبّت الحزمة على موقع ERPNext v15+ الخاص بك (`Bench` أو `Docker`):**
+   - **على بيئة Frappe Bench (`Linux x86_64`، دعم تلقائي لـ `Python 3.10 / 3.11 / 3.12`):**
      ```bash
      cd ~/frappe-bench
      ./env/bin/pip install --no-deps /path/to/<dynamic_desk_pos_release_package>
@@ -308,21 +347,25 @@ When the optional **Demo Seed Data** package is loaded in **Dynamic Desk POS**, 
      docker compose exec backend bench --site <your-site> migrate
      ```
 3. **فعّل التجربة المجانية من `/dd-pos-settings` واحصل على `+15` يوماً إضافياً:**
-   سجّل الدخول بصلاحية `System Manager` وافتح `https://<your-site>/dd-pos-settings` لتفعيل **التجربة المجانية (30 يوماً)** فوراً عبر رمز التحقق البريدي أو مفتاح الترخيص أو رفع ملف `.lic` بدون إنترنت، ثم ابدأ البيع من `/dd-pos`.
-   > ⭐ **احصل على `45` يوماً تجريبياً مجانياً:** شارك تجربتك أو مراجعتك الفنية في منتدى **[GitHub Discussions](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)**، ثم الصق رابط مشاركتك داخل `/dd-pos-settings` ليتم منحك **`+15` يوماً مجانياً إضافياً** تلقائياً! *(ضمان سيادة البيانات 100%: حتى بعد انتهاء الفترة التجريبية تبقى جميع فواتيرك وقيودك وتقاريرك في ERPNext متاحة بالكامل للقراءة والتصدير).*
+   سجّل الدخول بصلاحية `System Manager` وافتح `https://<your-site>/dd-pos-settings` لتفعيل **التجربة المجانية (30 يوماً)** فوراً عبر مفتاح الترخيص أو رفع ملف `.lic` بدون إنترنت، ثم ابدأ البيع من `/dd-pos`.
+   > ⭐ **احصل على `45` يوماً تجريبياً مجانياً:** شارك تجربتك أو مراجعتك الفنية في منتدى **[GitHub Discussions](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)**، ثم الصق رابط مشاركتك داخل `/dd-pos-settings` ليتم منحك **`+15` يوماً مجانياً إضافياً** تلقائياً! *(ضمان سيادة البيانات 100%: حتى عند انتهاء التجربة أو الرخصة، يضمن النظام وضع انتقال آمن غير مدمّر يحفظ كامل صلاحية قراءة الفواتير والقيود ويسمح بإغلاق أي وردية مفتوحة).*
 
-### 💳 الباقات والأسعار
+### 💳 الباقات والتسعير ونطاق منظومة Dynamic Desk
 
-| الباقة | الحالة والتوفر | المزايا المشمولة | البدء / التواصل |
+| الباقة / المنتج | الحالة والتوفر | المزايا والجدول الزمني | البدء / التواصل |
 | :--- | :---: | :--- | :--- |
-| **التجربة المجانية — 30 يوماً**<br>*(30-Day Free Trial)* | **🟢 متاح الآن مجاناً** | بدون بطاقة ائتمانية · كامل مزايا الإصدار `v2.4` لجميع القطاعات · تفعيل سحابي فوري أو أوفلاين بملف `.lic` · **`+15` يوماً إضافياً** (`45` يوماً إجمالاً) عبر مشاركة مراجعتك في **[GitHub Discussions](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)** · سيادة كاملة على بياناتك 100%. | **[ابدأ التجربة المجانية ↗](https://dynamicdesk.matjarypro.com)**<br>**[جرّب الديمو الحي ↗](https://dev-desk.matjarypro.com)** |
-| **الباقات التجارية والسنوية**<br>*(Commercial / Paid Plans)* | **🕒 قريباً — تواصل معنا** | تراخيص تشغيلية للشركات وتعدد الفروع مع دعم فني وتحديثات دورية معتمدة تناسب حجم منشأتك. | **[dynamicdesksupport@gmail.com](mailto:dynamicdesksupport@gmail.com)**<br>**[dynamicdesk.matjarypro.com](https://dynamicdesk.matjarypro.com)** |
+| **Dynamic Desk POS `v2.4.1` — التجربة المجانية (30 يوماً)** | **🟢 متاح الآن مجاناً** | تفعيل فوري بحقل نطاق الموقع فقط بدون بطاقة ائتمانية · كامل مزايا الإصدار `v2.4.1` لجميع القطاعات · حزمة `Python 3.10–3.12` موحّدة وتفعيل أوفلاين بملف `.lic` · **`+15` يوماً إضافياً** (`45` يوماً إجمالاً) عبر **[GitHub Discussions](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)** · سيادة كاملة على بياناتك 100%. | **[تحميل التجربة المجانية ↗](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)**<br>**[صفحة المنتج ↗](https://dynamicdesk.matjarypro.com/portal/product/dynamic-desk-pos)** · **[الديمو الحي ↗](https://dev-desk.matjarypro.com)** |
+| **Dynamic Desk POS — الباقات التجارية (السنوية والدائمة)** | **🗓️ تُفتتح `2027-01-15`** | تراخيص مواقع سنوية ودائمة للشركات وتعدد الفروع مع انتقال آمن غير مدمّر عند انتهاء الرخصة وتحديثات دورية بضمان `Zero Core Patches`. *(برنامج الشركاء متاح: خصم فوري `5%` للعميل وعمولة `5%` للشريك).* | **[برنامج الشركاء ↗](https://dynamicdesk.matjarypro.com/portal/affiliate)**<br>**[مركز الدعم ↗](https://dynamicdesk.matjarypro.com/portal/support)** · **[dynamicdesksupport@gmail.com](mailto:dynamicdesksupport@gmail.com)** |
+
+> 🌐 **شفافية نطاق منظومة Dynamic Desk (`المتاح الآن` مقابل `قريباً — Coming Soon`):**
+> - **متاح الآن (`Available Now`):** **Dynamic Desk POS (`v2.4.1`)** — نظام نقاط البيع المستقل لـ `ERPNext v15+` (التجربة المجانية لمدة 30 يوماً متاحة الآن؛ التراخيص المدفوعة تُفتتح `2027-01-15`).
+> - **تطبيقات المنظومة الشقيقة القادمة (`Coming Soon`):** **Dynamic Desk** *(الواجهة التنفيذية الحديثة الموحّدة لـ ERPNext — `Coming Soon`)* · **Dynamic Desk ZATCA** *(الفوترة الإلكترونية السعودية المرحلة الثانية — `Coming Soon`)* · **Dynamic Desk AI Copilot** *(وكلاء الأعمال بالذكاء الاصطناعي الملتزمون بالصلاحيات — `Coming Soon`)* · **Dynamic Desk WooCommerce** *(المزامنة ثنائية الاتجاه للمتاجر الإلكترونية — `Coming Soon`)* · **Dynamic Desk Themes** *(ستة ثيمات ثنائية اللغة فاتحة وداكنة لـ ERPNext — `Coming Soon`)*. للاطلاع الكامل: **[dynamicdesk.matjarypro.com/llms.txt](https://dynamicdesk.matjarypro.com/llms.txt)** و**[dynamicdesk.matjarypro.com/roadmap](https://dynamicdesk.matjarypro.com/roadmap)**.
 
 ### لماذا Dynamic Desk POS
 
 | | |
 |---|---|
-| 🚦 **فحص جاهزية بالإشارة الضوئية (`v2.4`)** | تشخيص استباقي `🟢 / 🟡 / 🔴` للحسابات والزكاة لكل نقطة بيع، طابور استثناءات ضريبية، ودعم `Sales Invoice` المباشر أو `POS Invoice` المجمّع |
+| 🚦 **فحص جاهزية بالإشارة الضوئية (`v2.4.1`)** | تشخيص استباقي `🟢 / 🟡 / 🔴` للحسابات والزكاة لكل نقطة بيع، طابور استثناءات ضريبية، ودعم `Sales Invoice` المباشر أو `POS Invoice` المجمّع |
 | 🖥️ **تحكم لكل ملف نقطة بيع** | يحدّد كل `POS Profile` نمط العرض الافتراضي (`شبكة` / `جدول` / `سلة كاملة`) وإظهار **وحدة القياس** و**الضريبة** والإجمالي **الصافي / الشامل** على سطر السلة — بتخطيط مختلف لكل فرع أو كاونتر |
 | ⚡ **مصمم للسرعة** | سلة فورية، وضع **السلة السريعة الكاملة** للباركود، نافذة دفع من عمودين بلا تمرير، وطباعة حرارية صامتة (`--kiosk-printing`) |
 | 🎨 **واجهة أنيقة وقابلة للتخصيص** | شريط علوي نظيف من 5 عناصر، قائمة **`🧰 الأدوات`** الموحّدة، **6 ثيمات لونية فورية**، وفئات نقدية مخصّصة لكل عملة |
@@ -445,7 +488,7 @@ When the optional **Demo Seed Data** package is loaded in **Dynamic Desk POS**, 
 
 <div align="center">
 
-**🎁 [30-Day Free Trial](https://dynamicdesk.matjarypro.com)** · **🚀 [Live Demo](https://dev-desk.matjarypro.com)** · **📦 [Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases) & [Changelog](CHANGELOG.md)** · **⭐ [GitHub Discussions (+15 Bonus Days)](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)** · **🐙 [GitHub Showcase](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk)** · **✉️ [dynamicdesksupport@gmail.com](mailto:dynamicdesksupport@gmail.com)**
+**🎁 [30-Day Free Trial (`v2.4.1`)](https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)** · **🌐 [Product Page](https://dynamicdesk.matjarypro.com/portal/product/dynamic-desk-pos)** · **🚀 [Live Demo](https://dev-desk.matjarypro.com)** · **🤖 [`llms.txt` (AI Specs)](./llms.txt)** · **📦 [Releases](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/releases) & [Changelog](CHANGELOG.md)** · **⭐ [GitHub Discussions (+15 Bonus Days)](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions)** · **🐙 [GitHub Showcase](https://github.com/jumanalezzi/erpnext-pos-dynamic-desk)** · **✉️ [dynamicdesksupport@gmail.com](mailto:dynamicdesksupport@gmail.com)**
 
 © 2026 Dynamic Desk — Licensed under the [Proprietary Commercial & Evaluation License](LICENSE.md)
 

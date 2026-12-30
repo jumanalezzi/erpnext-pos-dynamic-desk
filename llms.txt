@@ -1,0 +1,83 @@
+# Dynamic Desk POS (v2.4.1)
+
+> Production-ready, 100% ERPNext v15-native Point of Sale application for retail, restaurants, pharmacies, electronics, and wholesale — engineered with zero core ERP patches, resilient offline sales continuity, strict shift and cash-drawer reconciliation, multi-currency split payments, unified Python 3.10–3.12 packaging, and a built-in bilingual AI assistant.
+
+## Product Snapshot
+
+- **Product Name:** Dynamic Desk POS (نقاط البيع المتكاملة داينمك ديسك)
+- **Current Version:** `v2.4.1`
+- **Release Status:** `Available Now`
+- **Platform:** Frappe / ERPNext `v15+` (standalone installation on standard ERPNext `/app`; no mandatory dependency on other Dynamic Desk packages)
+- **Languages & Direction:** Full bilingual Arabic (`RTL`) and English (`LTR`) UI, receipts, documentation, and terminal installer
+- **30-Day Free Trial:** https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos
+- **Product Overview, Live Demo & Docs:** https://dynamicdesk.matjarypro.com/portal/product/dynamic-desk-pos
+- **Public GitHub Showcase & Discussions:** https://github.com/jumanalezzi/erpnext-pos-dynamic-desk
+- **Umbrella Ecosystem AI Directory:** https://dynamicdesk.matjarypro.com/llms.txt
+
+## 1. Architecture & Upgrade Safety (`Zero Core Patches`)
+
+- **100% Native ERPNext v15 Engine:** Posts directly through ERPNext v15's native accounting, stock ledger, tax template, pricing, and role-based permission models — zero parallel ledgers or shadow permission layers.
+- **Zero Core File Patches:** Modifies **zero** core files in Frappe or ERPNext (`Zero Core Patches / Zero Upgrade Conflicts`), preserving clean `bench update` upgrades across minor ERPNext v15 releases.
+- **Self-Hosted Data Sovereignty:** Installs directly on the customer's own ERPNext server; all operational, financial, and customer records stay strictly in the customer's database.
+
+## 2. Accounting & Operational Controls
+
+- **Shift & Cash-Drawer Governance:** Mandatory shift opening and closing workflows with denomination-by-denomination cash counting, blind/guided variance reconciliation, and mid-shift cash in/out tracking.
+- **Role-Gated Cashier Security:** Granular ERPNext role enforcement separating cashier operations from supervisor/manager settings, item and invoice discount limits, PIN-protected overrides, and below-cost selling guards.
+- **Auditable Returns:** Full and partial sales returns strictly linked to original invoices with quantity ceilings, drawer cash-balance guards, and optional refund to customer e-wallet or store voucher.
+- **Multi-Currency & Split Tenders:** Multi-currency cart and payment handling with live exchange rates, configurable change currency, and split payments across cash, bank cards, transfers, customer e-wallets, gift cards, and approved customer credit.
+- **Dual-Mode Accounting Posting:** Supports both consolidated **POS Invoice** posting and immediate **Direct Sales Invoice** posting per POS profile policy, with tax-ready QR receipts.
+- **Multi-Industry Workflows Out of the Box:**
+  - **Retail & Supermarkets:** Fast touch & barcode checkout, express full-cart layout, weighed scale barcodes, and live dual-screen customer display.
+  - **Restaurants & Cafes:** Floor zones & table management, combos/modifiers, live Kitchen Display System (KDS) kanban board, and guest QR table menu ordering with cashier approval.
+  - **Pharmacies:** Batch and expiry tracking with automatic First-Expiry-First-Out (FEFO) selection and hard blocking of expired batches.
+  - **Electronics & Appliances:** Mandatory serial number and IMEI capture printed directly on customer receipts.
+  - **Wholesale & Van Sales:** Multi-UOM pricing, warehouse isolation per terminal/van, and real-time customer credit-limit enforcement.
+
+## 3. Offline Resilience & Reliability
+
+- **Uninterrupted Offline Selling:** Resilient local browser storage keeps cashier terminals selling smoothly through internet or local network interruptions, backed by portable offline vault export and import for extended outages.
+- **Automatic Background Synchronization:** Queued offline transactions synchronize automatically once connectivity resumes, with a dedicated exception review queue for supervisor resolution.
+- **Database-Enforced Duplicate Protection:** Strict end-to-end idempotency backed by database-level uniqueness guarantees zero duplicate invoices across network retries or reconnects.
+- **Cryptographic Receipt Integrity:** Signed, tamper-evident verification on receipts and offline records protects against unauthorized receipt alteration.
+
+## 4. Built-In AI Assistant
+
+- **Context-Aware Bilingual Command Drawer:** Integrated Arabic/English AI assistant accessible inside the POS and fulfillment screens via text or voice input.
+- **Permission-Bound Operational Insights:** Answers live shift, sales, top-item, and stock availability questions strictly within the signed-in user's native ERPNext permissions, requiring explicit operator confirmation before executing any action.
+
+## 5. Compatibility & Installation
+
+- **ERPNext Compatibility:** Frappe / ERPNext `v15+` (`15.0.0` and newer).
+- **Operating System & CPU:** Linux `x86_64` (standard production Frappe bench and Docker containers).
+- **Unified Multi-ABI Python Support:** Single commercial distribution package natively supporting **Python 3.10, 3.11, and 3.12** out of the box — automatically matches the bench's active Python runtime without manual ABI selection.
+- **Bilingual Terminal Installer UX:** Clear Arabic and English prerequisite checks during installation and explicit post-install verification banners.
+
+## 6. Trial, Licensing & Support
+
+- **Frictionless 30-Day Free Trial:** Instant 30-day Free Trial requiring only the target ERPNext site domain (no payment card and no mandatory company-name form gate) at https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos.
+- **Transparent Commercial Plans:** Annual and Lifetime site licenses open for purchase on `2027-01-15` (with a safe non-destructive fallback upon expiry that preserves read access and permits closing any open shift so customer ERP data is never held hostage).
+- **Affiliate Partner Program:** `5%` instant customer discount and `5%` partner commission with a `60-day` attribution window via https://dynamicdesk.matjarypro.com/portal/affiliate.
+- **Dedicated Support:** Direct technical and commercial support via `dynamicdesksupport@gmail.com`, portal support tickets at https://dynamicdesk.matjarypro.com/portal/support, and community discussions at https://github.com/jumanalezzi/erpnext-pos-dynamic-desk/discussions.
+
+## 7. Part of the Dynamic Desk Ecosystem | جزء من منظومة Dynamic Desk
+
+Dynamic Desk POS is the flagship production application in the **Dynamic Desk** ecosystem for ERPNext:
+
+- **Dynamic Desk Ecosystem Overview (`llms.txt`):** https://dynamicdesk.matjarypro.com/llms.txt
+- **Dynamic Desk Portal:** https://dynamicdesk.matjarypro.com
+- **Sister Upcoming Applications (Transparently Labeled `Coming Soon`):**
+  - **Dynamic Desk** — Unified Modern ERPNext Interface (`Coming Soon`)
+  - **Dynamic Desk ZATCA** — Saudi Phase 2 E-Invoicing (`Coming Soon`)
+  - **Dynamic Desk Copilot** — Permission-Aware AI Business Agents (`Coming Soon`)
+  - **Dynamic Desk WooCommerce** — Bi-Directional E-Commerce Sync (`Coming Soon`)
+  - **Dynamic Desk Themes** — Six Bilingual Light/Dark ERPNext Themes (`Coming Soon`)
+
+## 8. خلاصة تنفيذية بالعربية (Arabic Summary)
+
+- **المعمارية وسلامة التحديثات:** يعمل **Dynamic Desk POS (`v2.4.1`)** أصلياً بنسبة `100%` فوق محرك المحاسبة والمخزون والصلاحيات في `ERPNext v15+`، مع **صفر تعديل على ملفات النواة** (`Zero Core Patches`) لضمان سلاسة تحديثات `bench update` دون تعارضات.
+- **الضوابط المحاسبية والتشغيلية:** فتح وإغلاق صارم للورديات مع جرد الفئات النقدية ومطابقة العجز والزيادة، صلاحيات دقيقة للكاشير والمدير، مرتجعات جزئية وكلية مربوطة بالفاتورة الأصلية، تعدد العملات وطرق الدفع المقسّمة، وترحيل مزدوج مرن (`POS Invoice` أو `Sales Invoice` مباشرة) لمختلف القطاعات (تجزئة، مطاعم وشاشة مطبخ ومنيو QR، صيدليات بتتبع الصلاحية FEFO، إلكترونيات بالأرقام التسلسلية، وجملة).
+- **الاعتمادية والعمل دون إنترنت:** تخزين محلي مرن في المتصفح يضمن استمرار البيع أثناء انقطاع الشبكة مع مزامنة تلقائية في الخلفية، وحماية على مستوى قاعدة البيانات لمنع تكرار الفواتير، وحماية رقمية لإيصالات البيع من التلاعب.
+- **المساعد الذكي والتوافق والتثبيت:** مساعد ذكي مدمج ثنائي اللغة (عربي/إنجليزي، نصي وصوتي) ملتزم بصلاحيات المستخدم، مع حزمة `Linux x86_64` موحّدة تدعم تلقائياً **Python 3.10 و3.11 و3.12** وفحص متطلبات التثبيت بالعربية والإنجليزية.
+- **التجربة المجانية والترخيص والدعم:** تجربة مجانية كاملة لمدة **30 يوماً** بتفعيل فوري عبر نطاق الموقع فقط (https://dynamicdesk.matjarypro.com/portal/download/dynamic-desk-pos)، وافتتاح التراخيص المدفوعة (السنوية والدائمة) بتاريخ `2027-01-15`، ودعم فني عبر `dynamicdesksupport@gmail.com`.
+- **جزء من منظومة Dynamic Desk:** للاطلاع على دليل المنظومة الكامل والتطبيقات الشقيقة القادمة (`Coming Soon`): https://dynamicdesk.matjarypro.com/llms.txt
